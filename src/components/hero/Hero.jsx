@@ -5,11 +5,16 @@ import { FaMinus } from 'react-icons/fa'
 const Hero = () => {
 	return (
 		<div className='relative w-full h-screen overflow-hidden'>
+			{/* Preload video in head */}
+			<link rel='preload' as='video' href={backgroundVideo} type='video/mp4' />
+
 			{/* Video tag */}
 			<video
 				autoPlay
 				muted
 				loop
+				playsInline
+				preload='auto'
 				className='absolute top-0 left-0 w-full h-full object-cover z-[-1]'
 			>
 				<source src={backgroundVideo} type='video/mp4' />
@@ -39,8 +44,8 @@ const Hero = () => {
 						Currently working at{' '}
 						<span className='text-[#4A9CF3]'>Tourism Committee</span> as UX/UI
 						Designer and Head of IT department, crafting the design and user
-						experience for native products, blending aesthetic vison with
-						<span className='text-[#4A9CF3]'>user-centered strategies</span>
+						experience for native products, blending aesthetic vision with
+						<span className='text-[#4A9CF3]'> user-centered strategies</span>
 					</h3>
 				</div>
 			</div>
