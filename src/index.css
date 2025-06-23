@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+@font-face {
+	font-family: 'Blauer Nue';
+	src: url('./assets/fonts/Blauer-Nue-Regular.otf') format('opentype');
+	font-weight: 400;
+	font-style: normal;
+}
+
+body {
+	font-family: 'Blauer Nue', sans-serif;
+}
+
+/* Scrollbar - WebKit (Chrome, Safari) */
+::-webkit-scrollbar {
+	width: 8px;
+	height: 8px;
+}
+
+::-webkit-scrollbar-track {
+	background: #f1f1f1;
+	border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+	background: #888;
+	border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: #555;
+}
+
+/* 🔄 Chapga (left) harakat */
+@keyframes marquee-left {
+	0% {
+		transform: translateX(100%);
+	}
+	100% {
+		transform: translateX(-100%);
+	}
+}
+
+/* 🔄 O‘nga (right) harakat */
+@keyframes marquee-right {
+	0% {
+		transform: translateX(-100%);
+	}
+	100% {
+		transform: translateX(100%);
+	}
+}
+
+/* 🔄 Klasslar */
+.animate-marquee-left {
+	animation: marquee-left 10s linear infinite;
+}
+
+.animate-marquee-right {
+	animation: marquee-right 10s linear infinite;
+}
