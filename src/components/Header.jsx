@@ -1,12 +1,12 @@
-import { NavLink, useLocation } from 'react-router-dom'
+import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 
-import logo1x from '../../assets/images/logo@1x.png'
-import logo2x from '../../assets/images/logo@2x.png'
+import logo1x from '../assets/images/logo@1x.png'
+import logo2x from '../assets/images/logo@2x.png'
 
-import instagramIcon from '../../assets/svg/instagram.svg'
-import telegramIcon from '../../assets/svg/telegram.svg'
-import linkedInIcon from '../../assets/svg/linkednIn.svg'
+import instagramIcon from '../assets/svg/instagram.svg'
+import telegramIcon from '../assets/svg/telegram.svg'
+import linkedInIcon from '../assets/svg/linkednIn.svg'
 
 const Header = () => {
 	const [isScrolled, setIsScrolled] = useState(false)
@@ -27,7 +27,7 @@ const Header = () => {
 				isScrolled
 					? 'bg-white shadow-md py-[1.25rem] px-[4rem] text-black'
 					: `bg-transparent py-[2.5rem] px-[4rem] ${
-							location.pathname === '/about' ? 'text-black' : 'text-white'
+							location.pathname !== '/resume' ? 'text-black' : 'text-white'
 					  }`
 			}`}
 		>
@@ -52,12 +52,14 @@ const Header = () => {
 			</nav>
 
 			{/* Logo */}
-			<img
-				src={logo1x}
-				srcSet={`${logo1x} 1x, ${logo2x} 2x`}
-				alt='Logo'
-				className='w-[14.375rem] h-[2.3125rem] cursor-pointer'
-			/>
+			<Link to='/'>
+				<img
+					src={logo1x}
+					srcSet={`${logo1x} 1x, ${logo2x} 2x`}
+					alt='Logo'
+					className='w-[14.375rem] h-[2.3125rem] cursor-pointer'
+				/>
+			</Link>
 
 			{/* Social Media */}
 			<div className='flex gap-[1rem] items-center'>

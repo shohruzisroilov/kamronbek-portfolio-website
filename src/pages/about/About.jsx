@@ -1,4 +1,6 @@
-import { AboutHero, DesignProductAbout, MyExperience } from '../../components'
+import { MyExperience } from '../../components'
+import AboutHero from './AboutHero'
+import DesignProductAbout from './DesignProductAbout'
 
 const About = () => {
 	return (

@@ -1,4 +1,7 @@
-import { Hero, HeroNext, MyExperience, Projects } from '../../components'
+import { MyExperience } from '../../components'
+import Hero from './Hero'
+import HeroNext from './HeroNext'
+import Projects from './Projects'
 
 const HomePage = () => {
 	return (

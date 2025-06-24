@@ -3,12 +3,14 @@ import rightIcon from '../../assets/icons/right-arrow.png'
 import { FaMinus } from 'react-icons/fa'
 
 const Hero = () => {
+	const scrollToProjects = () => {
+		const element = document.getElementById('projects')
+		if (element) {
+			element.scrollIntoView({ behavior: 'smooth' })
+		}
+	}
 	return (
 		<div className='relative w-full h-screen overflow-hidden'>
-			{/* Preload video */}
-			<link rel='preload' as='video' href={backgroundVideo} type='video/mp4' />
-
-			{/* Background Video */}
 			<video
 				autoPlay
 				muted
@@ -34,7 +36,10 @@ const Hero = () => {
 
 				<div className='w-full px-[4rem] mt-[7.8125rem] flex flex-col md:flex-row justify-between items-start gap-[2rem]'>
 					{/* Button */}
-					<div className='flex items-center gap-[1rem] cursor-pointer'>
+					<div
+						className='flex items-center gap-[1rem] cursor-pointer'
+						onClick={scrollToProjects}
+					>
 						<img
 							src={rightIcon}
 							alt='right icon'
