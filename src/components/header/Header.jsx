@@ -1,4 +1,5 @@
-import { Link } from 'react-router-dom'
+import { NavLink, useLocation } from 'react-router-dom'
+import { useEffect, useState } from 'react'
 
 import logo1x from '../../assets/images/logo@1x.png'
 import logo2x from '../../assets/images/logo@2x.png'
@@ -6,86 +7,89 @@ import logo2x from '../../assets/images/logo@2x.png'
 import instagramIcon from '../../assets/svg/instagram.svg'
 import telegramIcon from '../../assets/svg/telegram.svg'
 import linkedInIcon from '../../assets/svg/linkednIn.svg'
-import { useEffect, useState } from 'react'
 
 const Header = () => {
 	const [isScrolled, setIsScrolled] = useState(false)
+	const location = useLocation()
 
 	useEffect(() => {
 		const handleScroll = () => {
-			setIsScrolled(window.scrollY > 10) // 10px dan past bo‘lsa transparent
+			setIsScrolled(window.scrollY > 10)
 		}
 
 		window.addEventListener('scroll', handleScroll)
 		return () => window.removeEventListener('scroll', handleScroll)
 	}, [])
+
 	return (
 		<div
-			className={` flex justify-between items-center bg-transparent fixed top-0 right-0 left-0 z-30 ${
+			className={`flex justify-between items-center fixed top-0 right-0 left-0 z-30 transition-all duration-300 ${
 				isScrolled
-					? 'bg-white shadow-md py-5 px-16 text-black'
-					: 'bg-transparent py-10 px-16 text-white'
+					? 'bg-white shadow-md py-[1.25rem] px-[4rem] text-black'
+					: `bg-transparent py-[2.5rem] px-[4rem] ${
+							location.pathname === '/about' ? 'text-black' : 'text-white'
+					  }`
 			}`}
 		>
-			{/* Navigatsiya */}
+			{/* Navigation */}
 			<nav>
-				<ul className='flex gap-10'>
-					<li>
-						<Link
-							to='/about'
-							className=' font-normal text-[20px] leading-[100%] tracking-[0%]'
-						>
-							About
-						</Link>
-					</li>
-					<li>
-						<Link
-							to='/portfolio'
-							className=' font-normal text-[20px] leading-[100%] tracking-[0%]'
-						>
-							Portfolio
-						</Link>
-					</li>
-					<li>
-						<Link
-							to='/resume'
-							className='text-[#4A9CF3] font-normal text-[20px] leading-[100%] tracking-[0%]'
-						>
-							Resume
-						</Link>
-					</li>
+				<ul className='flex gap-[2.5rem]'>
+					{['about', 'portfolio', 'resume'].map(route => (
+						<li key={route}>
+							<NavLink
+								to={`/${route}`}
+								className={({ isActive }) =>
+									`font-normal text-[1.25rem] leading-[100%] tracking-[0%] transition-colors duration-200 ${
+										isActive ? 'text-[#4A9CF3]' : 'hover:text-[#4A9CF3]'
+									}`
+								}
+							>
+								{route.charAt(0).toUpperCase() + route.slice(1)}
+							</NavLink>
+						</li>
+					))}
 				</ul>
 			</nav>
 
 			{/* Logo */}
-			<div>
-				<img
-					src={logo1x}
-					srcSet={`${logo1x} 1x, ${logo2x} 2x`}
-					alt='Logo'
-					className='w-[230px] h-[37px] cursor-pointer'
-				/>
-			</div>
+			<img
+				src={logo1x}
+				srcSet={`${logo1x} 1x, ${logo2x} 2x`}
+				alt='Logo'
+				className='w-[14.375rem] h-[2.3125rem] cursor-pointer'
+			/>
 
 			{/* Social Media */}
-			<div className='flex gap-4 items-center'>
-				<h3 className=' font-normal text-[20px] leading-[100%] tracking-[0%]'>
+			<div className='flex gap-[1rem] items-center'>
+				<h3 className='font-normal text-[1.25rem] leading-[100%] tracking-[0%]'>
 					Find me on:
 				</h3>
-				<ul className='flex gap-6'>
+				<ul className='flex gap-[1.5rem]'>
 					<li>
 						<a href='#' target='_blank' rel='noopener noreferrer'>
-							<img src={instagramIcon} alt='Instagram' className='w-6 h-6' />
+							<img
+								src={instagramIcon}
+								alt='Instagram'
+								className='w-[1.5rem] h-[1.5rem]'
+							/>
 						</a>
 					</li>
 					<li>
 						<a href='#' target='_blank' rel='noopener noreferrer'>
-							<img src={telegramIcon} alt='Telegram' className='w-6 h-6' />
+							<img
+								src={telegramIcon}
+								alt='Telegram'
+								className='w-[1.5rem] h-[1.5rem]'
+							/>
 						</a>
 					</li>
 					<li>
 						<a href='#' target='_blank' rel='noopener noreferrer'>
-							<img src={linkedInIcon} alt='LinkedIn' className='w-6 h-6' />
+							<img
+								src={linkedInIcon}
+								alt='LinkedIn'
+								className='w-[1.5rem] h-[1.5rem]'
+							/>
 						</a>
 					</li>
 				</ul>

@@ -8,74 +8,82 @@ import { FaArrowRightLong } from 'react-icons/fa6'
 
 const Projects = () => {
 	return (
-		<div className='px-16 w-full'>
+		<div className='px-[4rem] w-full'>
+			{/* First Big Project */}
 			<div>
 				<div className='relative group rounded-2xl overflow-hidden'>
 					<img
 						src={project1x}
 						srcSet={`${project1x} 1x, ${project2x} 2x`}
-						alt='Project 1'
+						alt='Million TV'
 						className='w-full h-auto object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
 					/>
-					<div className='w-16 h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-5 left-5 cursor-pointer transition-transform duration-300 ease-in-out hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
-						<FaArrowRightLong className='text-white text-2xl transition-all duration-300 ease-in-out' />
+					{/* Arrow button */}
+					<div className='w-[4rem] h-[4rem] rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-[1.25rem] left-[1.25rem] cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
+						<FaArrowRightLong className='text-white text-[1.5rem] transition-all duration-300' />
 					</div>
-					<div className='text-white absolute top-5 right-5 rounded-full px-4 py-2 bg-[#0000004D] backdrop-blur-[25px]'>
-						<ul className='flex list-disc gap-8 font-medium text-[16px] leading-[100%] tracking-[0em]'>
+					{/* Tag badges */}
+					<div className='text-white absolute top-[1.25rem] right-[1.25rem] rounded-full px-[1rem] py-[0.5rem] bg-[#0000004D] backdrop-blur-[25px]'>
+						<ul className='flex list-disc gap-[2rem] font-medium text-[1rem]'>
 							<li className='list-none'>Mobile app</li>
 							<li>Website</li>
 							<li>Smart Tv</li>
 						</ul>
 					</div>
 				</div>
-				<h3 className='mt-4 font-semibold text-[48px] leading-[100%] tracking-[0em]'>
+				<h3 className='mt-[1rem] font-semibold text-[3rem] leading-none tracking-tight transition-all duration-300 group-hover:text-[#4A9CF3]'>
 					Million TV
 				</h3>
 			</div>
-			<div className='w-full mt-12 grid grid-cols-2 gap-6'>
-				<div>
-					<div className='relative group rounded-2xl overflow-hidden'>
+
+			{/* Grid Projects */}
+			<div className='w-full mt-[3rem] grid grid-cols-1 md:grid-cols-2 gap-[1.5rem]'>
+				{/* Project 2 */}
+				<div className='group'>
+					<div className='relative rounded-2xl overflow-hidden'>
 						<img
 							src={project21x}
 							srcSet={`${project21x} 1x, ${project22x} 2x`}
-							alt='Project 1'
-							className='w-full h-auto object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
+							alt='Mobile Nasiya'
+							className='w-full h-auto object-cover rounded-2xl transition-transform duration-500 group-hover:scale-105'
 						/>
-						<div className='w-16 h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-5 left-5 cursor-pointer transition-transform duration-300 ease-in-out hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
-							<FaArrowRightLong className='text-white text-2xl transition-all duration-300 ease-in-out' />
+						<div className='w-[4rem] h-[4rem] rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-[1.25rem] left-[1.25rem] cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
+							<FaArrowRightLong className='text-white text-[1.5rem]' />
 						</div>
-						<div className='text-white absolute top-5 right-5 rounded-full px-4 py-2 bg-[#0000004D] backdrop-blur-[25px]'>
-							<ul className='flex list-disc gap-8 font-medium text-[16px] leading-[100%] tracking-[0em]'>
+						<div className='text-white absolute top-[1.25rem] right-[1.25rem] rounded-full px-[1rem] py-[0.5rem] bg-[#0000004D] backdrop-blur-[25px]'>
+							<ul className='flex list-disc gap-[2rem] font-medium text-[1rem]'>
 								<li className='list-none'>Mobile app</li>
 								<li>Website</li>
 							</ul>
 						</div>
 					</div>
-					<h3 className='mt-4 font-semibold text-[40px] leading-[100%] tracking-[0em]'>
-						Mobile nasiya
+					<h3 className='mt-[1rem] font-semibold text-[2.5rem] leading-none tracking-tight group-hover:text-[#4A9CF3] transition-all duration-300'>
+						Mobile Nasiya
 					</h3>
 				</div>
-				<div>
-					<div className='relative group rounded-2xl overflow-hidden'>
+
+				{/* Project 3 */}
+				<div className='group'>
+					<div className='relative rounded-2xl overflow-hidden'>
 						<img
 							src={project31x}
 							srcSet={`${project31x} 1x, ${project32x} 2x`}
-							alt='Project 1'
-							className='w-full h-auto object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
+							alt='ETS International'
+							className='w-full h-auto object-cover rounded-2xl transition-transform duration-500 group-hover:scale-105'
 						/>
-						<div className='w-16 h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-5 left-5 cursor-pointer transition-transform duration-300 ease-in-out hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
-							<FaArrowRightLong className='text-white text-2xl transition-all duration-300 ease-in-out' />
+						<div className='w-[4rem] h-[4rem] rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-[1.25rem] left-[1.25rem] cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
+							<FaArrowRightLong className='text-white text-[1.5rem]' />
 						</div>
-						<div className='text-white absolute top-5 right-5 rounded-full px-4 py-2 bg-[#0000004D] backdrop-blur-[25px]'>
-							<ul className='flex list-disc gap-8 font-medium text-[16px] leading-[100%] tracking-[0em]'>
+						<div className='text-white absolute top-[1.25rem] right-[1.25rem] rounded-full px-[1rem] py-[0.5rem] bg-[#0000004D] backdrop-blur-[25px]'>
+							<ul className='flex list-disc gap-[2rem] font-medium text-[1rem]'>
 								<li className='list-none'>Mobile app</li>
 								<li>Website</li>
 								<li>Admin</li>
 							</ul>
 						</div>
 					</div>
-					<h3 className='mt-4 font-semibold text-[40px] leading-[100%] tracking-[0em]'>
-						ETS international
+					<h3 className='mt-[1rem] font-semibold text-[2.5rem] leading-none tracking-tight group-hover:text-[#4A9CF3] transition-all duration-300'>
+						ETS International
 					</h3>
 				</div>
 			</div>

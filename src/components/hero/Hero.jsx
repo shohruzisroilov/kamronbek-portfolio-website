@@ -4,11 +4,11 @@ import { FaMinus } from 'react-icons/fa'
 
 const Hero = () => {
 	return (
-		<div className={`relative w-full h-screen overflow-hidden`}>
-			{/* Preload video in head */}
+		<div className='relative w-full h-screen overflow-hidden'>
+			{/* Preload video */}
 			<link rel='preload' as='video' href={backgroundVideo} type='video/mp4' />
 
-			{/* Video tag */}
+			{/* Background Video */}
 			<video
 				autoPlay
 				muted
@@ -21,10 +21,10 @@ const Hero = () => {
 				Your browser does not support the video tag.
 			</video>
 
-			{/* Matn ustida */}
-			<div className='relative z-10 mt-[80px] flex flex-col items-center justify-center h-full text-white text-start'>
-				<h1 className='px-16 text-white font-blauer font-semibold text-[64.74px] leading-[140%] tracking-[0em] uppercase'>
-					I’m a Kamronbek <FaMinus className='inline mx-2' />{' '}
+			{/* Content Layer */}
+			<div className='relative z-10 mt-[5rem] flex flex-col items-center justify-center h-full text-white text-start'>
+				<h1 className='px-[4rem] text-white font-blauer font-semibold text-[4.04625rem] leading-[140%] tracking-[0em] uppercase'>
+					I’m a Kamronbek <FaMinus className='inline mx-[0.5rem]' />{' '}
 					<span className='text-[#4A9CF3] tracking-[0.11em]'>
 						A creative Designer
 					</span>{' '}
@@ -32,19 +32,26 @@ const Hero = () => {
 					<span className='text-[#4A9CF3] tracking-[0.11em]'> lived.</span>
 				</h1>
 
-				<div className='w-full px-16 mt-[125px] flex justify-between'>
-					<div className='flex items-center gap-4 cursor-pointer'>
-						<img src={rightIcon} alt='right icon' className='w-20 h-20' />
-						<p className='font-medium text-[24px] leading-[36px] tracking-[0%]'>
+				<div className='w-full px-[4rem] mt-[7.8125rem] flex flex-col md:flex-row justify-between items-start gap-[2rem]'>
+					{/* Button */}
+					<div className='flex items-center gap-[1rem] cursor-pointer'>
+						<img
+							src={rightIcon}
+							alt='right icon'
+							className='w-[5rem] h-[5rem]'
+						/>
+						<p className='font-medium text-[1.5rem] leading-[2.25rem] tracking-[0%]'>
 							View projects
 						</p>
 					</div>
-					<h3 className='text-white text-start font-normal text-[24px] leading-[100%] tracking-[0%] max-w-[860px]'>
+
+					{/* Description */}
+					<h3 className='text-white font-normal text-[1.5rem] leading-[100%] tracking-[0%] max-w-[53.75rem]'>
 						Currently working at{' '}
 						<span className='text-[#4A9CF3]'>Tourism Committee</span> as UX/UI
 						Designer and Head of IT department, crafting the design and user
-						experience for native products, blending aesthetic vision with
-						<span className='text-[#4A9CF3]'> user-centered strategies</span>
+						experience for native products, blending aesthetic vision with{' '}
+						<span className='text-[#4A9CF3]'>user-centered strategies</span>
 					</h3>
 				</div>
 			</div>
