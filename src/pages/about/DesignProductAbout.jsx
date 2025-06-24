@@ -1,6 +1,6 @@
+import { designImages } from '../../utils/designProductsData'
 import { motion } from 'framer-motion'
 import { useState } from 'react'
-import { designImages as images } from '../../utils/DesignProductData'
 
 const from = 0
 const to = '-100%'
@@ -23,8 +23,8 @@ const DesignProductAbout = () => {
 						transition={{ duration: 30, repeat: Infinity, ease: 'linear' }}
 						className='flex flex-shrink-0'
 					>
-						{images.map((image, index) => {
-							const actualIndex = index + loopIndex * images.length
+						{designImages?.map((image, index) => {
+							const actualIndex = index + loopIndex * designImages.length
 							const isHovered = hoverIndex === actualIndex
 							return (
 								<img

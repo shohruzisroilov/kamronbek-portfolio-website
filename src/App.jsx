@@ -1,7 +1,7 @@
 import { Routes, Route, Navigate } from 'react-router-dom'
-import { About, HomePage, ProjectDetail } from './pages'
 import Layout from './layout/Layout'
-import ScrollToTop from './components/ScrollToTop'
+import { About, HomePage, ProjectDetail } from './pages'
+import { ScrollToTop } from './components'
 
 const App = () => {
 	return (

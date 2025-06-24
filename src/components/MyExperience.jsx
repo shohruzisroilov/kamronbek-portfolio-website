@@ -1,5 +1,5 @@
-import { experiences } from '../utils/myExperienceData'
 import resumeIcons from '../assets/svg/resume-icon.svg'
+import { experiences } from '../utils/myExperiencesData'
 import Questions from './Questions'
 
 const MyExperience = ({ center, size }) => {
