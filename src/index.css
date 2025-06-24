@@ -2,8 +2,33 @@
 
 @font-face {
 	font-family: 'Blauer Nue';
-	src: url('./assets/fonts/Blauer-Nue-Regular.otf') format('opentype');
+	src: url('./assets/fonts/Blauer-Nue-Regular-iF6626350c83fdf.otf')
+		format('opentype');
 	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Blauer Nue';
+	src: url('./assets/fonts/Blauer-Nue-Semibold-iF6626350c8d55c.otf')
+		format('opentype');
+	font-weight: 600;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Blauer Nue';
+	src: url('./assets/fonts/Blauer-Nue-Medium-iF6626350c78103.otf')
+		format('opentype');
+	font-weight: 500;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Blauer Nue';
+	src: url('./assets/fonts/Blauer-Nue-Extrabold-iF6626350c4c856.otf')
+		format('opentype');
+	font-weight: 800;
 	font-style: normal;
 }
 
@@ -31,31 +56,28 @@ body {
 	background: #555;
 }
 
-/* 🔄 Chapga (left) harakat */
 @keyframes marquee-left {
 	0% {
-		transform: translateX(100%);
+		transform: translateX(0%);
 	}
 	100% {
-		transform: translateX(-100%);
+		transform: translateX(-50%);
 	}
 }
 
-/* 🔄 O‘nga (right) harakat */
 @keyframes marquee-right {
 	0% {
-		transform: translateX(-100%);
+		transform: translateX(0%);
 	}
 	100% {
-		transform: translateX(100%);
+		transform: translateX(50%);
 	}
 }
 
-/* 🔄 Klasslar */
 .animate-marquee-left {
-	animation: marquee-left 10s linear infinite;
+	animation: marquee-left 15s linear infinite;
 }
 
 .animate-marquee-right {
-	animation: marquee-right 10s linear infinite;
+	animation: marquee-right 15s linear infinite;
 }

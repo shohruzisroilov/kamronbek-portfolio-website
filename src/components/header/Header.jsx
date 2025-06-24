@@ -6,17 +6,34 @@ import logo2x from '../../assets/images/logo@2x.png'
 import instagramIcon from '../../assets/svg/instagram.svg'
 import telegramIcon from '../../assets/svg/telegram.svg'
 import linkedInIcon from '../../assets/svg/linkednIn.svg'
+import { useEffect, useState } from 'react'
 
 const Header = () => {
+	const [isScrolled, setIsScrolled] = useState(false)
+
+	useEffect(() => {
+		const handleScroll = () => {
+			setIsScrolled(window.scrollY > 10) // 10px dan past bo‘lsa transparent
+		}
+
+		window.addEventListener('scroll', handleScroll)
+		return () => window.removeEventListener('scroll', handleScroll)
+	}, [])
 	return (
-		<div className='py-10 px-16 flex justify-between items-center bg-transparent fixed top-0 right-0 left-0 z-30'>
+		<div
+			className={` flex justify-between items-center bg-transparent fixed top-0 right-0 left-0 z-30 ${
+				isScrolled
+					? 'bg-white shadow-md py-5 px-16 text-black'
+					: 'bg-transparent py-10 px-16 text-white'
+			}`}
+		>
 			{/* Navigatsiya */}
 			<nav>
 				<ul className='flex gap-10'>
 					<li>
 						<Link
 							to='/about'
-							className='text-white font-normal text-[20px] leading-[100%] tracking-[0%]'
+							className=' font-normal text-[20px] leading-[100%] tracking-[0%]'
 						>
 							About
 						</Link>
@@ -24,7 +41,7 @@ const Header = () => {
 					<li>
 						<Link
 							to='/portfolio'
-							className='text-white font-normal text-[20px] leading-[100%] tracking-[0%]'
+							className=' font-normal text-[20px] leading-[100%] tracking-[0%]'
 						>
 							Portfolio
 						</Link>
@@ -52,7 +69,7 @@ const Header = () => {
 
 			{/* Social Media */}
 			<div className='flex gap-4 items-center'>
-				<h3 className='text-white font-normal text-[20px] leading-[100%] tracking-[0%]'>
+				<h3 className=' font-normal text-[20px] leading-[100%] tracking-[0%]'>
 					Find me on:
 				</h3>
 				<ul className='flex gap-6'>

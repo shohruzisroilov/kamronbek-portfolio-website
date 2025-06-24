@@ -1,10 +1,11 @@
-import { Hero, HeroNext } from '../../components'
+import { Hero, HeroNext, Projects } from '../../components'
 
 const HomePage = () => {
 	return (
 		<>
 			<Hero />
-			{/* <HeroNext /> */}
+			<HeroNext />
+			<Projects />
 		</>
 	)
 }

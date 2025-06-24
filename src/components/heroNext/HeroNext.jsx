@@ -1,12 +1,19 @@
+import MarqueeText from './MarqueeText'
+
 const HeroNext = () => {
 	return (
-		<div className='w-full overflow-hidden whitespace-nowrap bg-gray-100 h-16 relative'>
-			<p className=' animate-marquee-left font-extrabold text-[64px] leading-[100%] tracking-[0%] uppercase text-black'>
-				Works Projects Showcase Casestudy
-			</p>
-			<p className='animate-marquee-right font-extrabold text-[64px] leading-[100%] tracking-[0%] uppercase text-[#240e0e]'>
-				O‘nga ketayotgan matn
-			</p>
+		<div className='relative w-full h-[250px] overflow-hidden bg-white'>
+			{/* Marquee Wrapper */}
+			<div className='absolute top-10 left-0 flex whitespace-nowrap animate-marquee-left'>
+				{/* Repeat 2 times */}
+				<MarqueeText color={'text-black'} />
+				<MarqueeText color={'text-black'} />
+			</div>
+			<div className='absolute top-30 right-0 flex whitespace-nowrap animate-marquee-right'>
+				{/* Repeat 2 times */}
+				<MarqueeText color={'text-[#F2F2F2]'} />
+				<MarqueeText color={'text-[#F2F2F2]'} />
+			</div>
 		</div>
 	)
 }
