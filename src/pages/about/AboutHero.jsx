@@ -5,14 +5,14 @@ import aboutme2x from '../../assets/images/aboutme@2x.png'
 const AboutHero = () => {
 	return (
 		<div
-			className='px-[4rem] pt-[8.75rem] h-screen w-full bg-cover bg-center rounded-2xl text-white flex items-center justify-between gap-[1.5rem]'
+			className='px-16 pt-[8.75rem] h-screen w-full bg-cover bg-center text-white flex items-center justify-between gap-6'
 			style={{ backgroundImage: `url(${aboutBgImage})` }}
 		>
-			<div className='max-w-[60%]'>
-				<h2 className='text-black font-semibold text-[3rem] leading-[100%] tracking-[0]'>
+			<div>
+				<h2 className='text-black font-semibold text-5xl leading-none tracking-normal'>
 					Hey there, I’m Kamronbek
 				</h2>
-				<ul className='flex flex-col gap-10 mt-[1.5rem] text-[#464646] font-medium text-[1.25rem] leading-[160%] tracking-[-0.005em]'>
+				<ul className='flex flex-col gap-10 mt-6 text-[#464646] font-medium text-xl leading-[160%] tracking-tight'>
 					<li>
 						<p>
 							I am a passionate and detail-oriented UX/UI Designer with over 3
@@ -38,11 +38,12 @@ const AboutHero = () => {
 					</li>
 				</ul>
 			</div>
+
 			<img
 				src={aboutme1x}
 				srcSet={`${aboutme1x} 1x, ${aboutme2x} 2x`}
 				alt='About me'
-				className='w-full max-w-[420px] h-auto object-cover rounded-2xl'
+				className='w-full max-w-[26.25rem] h-auto object-cover rounded-2xl'
 			/>
 		</div>
 	)

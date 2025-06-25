@@ -9,6 +9,7 @@ const Hero = () => {
 			element.scrollIntoView({ behavior: 'smooth' })
 		}
 	}
+
 	return (
 		<div className='relative w-full h-screen overflow-hidden'>
 			<video
@@ -24,34 +25,30 @@ const Hero = () => {
 			</video>
 
 			{/* Content Layer */}
-			<div className='relative z-10 mt-[5rem] flex flex-col items-center justify-center h-full text-white text-start'>
-				<h1 className='px-[4rem] text-white font-blauer font-semibold text-[4.04625rem] leading-[140%] tracking-[0em] uppercase'>
-					I’m a Kamronbek <FaMinus className='inline mx-[0.5rem]' />{' '}
-					<span className='text-[#4A9CF3] tracking-[0.11em]'>
+			<div className='relative z-10 mt-20 flex flex-col items-center justify-center h-full text-white text-start'>
+				<h1 className='px-16 text-white font-blauer font-semibold text-[4.04625rem] leading-[140%] tracking-normal uppercase'>
+					I’m a Kamronbek <FaMinus className='inline mx-2' />{' '}
+					<span className='text-[#4A9CF3] tracking-wider'>
 						A creative Designer
 					</span>{' '}
 					who creates experiences that are meant to be
-					<span className='text-[#4A9CF3] tracking-[0.11em]'> lived.</span>
+					<span className='text-[#4A9CF3] tracking-wider'> lived.</span>
 				</h1>
 
-				<div className='w-full px-[4rem] mt-[7.8125rem] flex flex-col md:flex-row justify-between items-start gap-[2rem]'>
+				<div className='w-full px-16 mt-[7.8125rem] flex flex-col md:flex-row justify-between items-start gap-8'>
 					{/* Button */}
 					<div
-						className='flex items-center gap-[1rem] cursor-pointer'
+						className='flex items-center gap-4 cursor-pointer'
 						onClick={scrollToProjects}
 					>
-						<img
-							src={rightIcon}
-							alt='right icon'
-							className='w-[5rem] h-[5rem]'
-						/>
-						<p className='font-medium text-[1.5rem] leading-[2.25rem] tracking-[0%]'>
+						<img src={rightIcon} alt='right icon' className='w-20 h-20' />
+						<p className='font-medium text-2xl leading-9 tracking-normal'>
 							View projects
 						</p>
 					</div>
 
 					{/* Description */}
-					<h3 className='text-white font-normal text-[1.5rem] leading-[100%] tracking-[0%] max-w-[53.75rem]'>
+					<h3 className='text-white font-normal text-2xl leading-none tracking-normal max-w-[53.75rem]'>
 						Currently working at{' '}
 						<span className='text-[#4A9CF3]'>Tourism Committee</span> as UX/UI
 						Designer and Head of IT department, crafting the design and user

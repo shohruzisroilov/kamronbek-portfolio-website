@@ -8,8 +8,9 @@ const Projects = () => {
 	const handleNavigate = id => {
 		navigate(`/projects/${id}`)
 	}
+
 	return (
-		<div className='px-[4rem] w-full' id='projects'>
+		<div className='px-16 w-full' id='projects'>
 			{/* First Project */}
 			{projects
 				.filter(p => p.large)
@@ -23,13 +24,13 @@ const Projects = () => {
 								className='w-full h-auto object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
 							/>
 							<div
-								className='w-[4rem] h-[4rem] rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-[1.25rem] left-[1.25rem] cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'
+								className='w-16 h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-5 left-5 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'
 								onClick={() => handleNavigate(project.id)}
 							>
-								<FaArrowRightLong className='text-white text-[1.5rem]' />
+								<FaArrowRightLong className='text-white text-2xl' />
 							</div>
-							<div className='text-white absolute top-[1.25rem] right-[1.25rem] rounded-full px-[1rem] py-[0.5rem] bg-[#0000004D] backdrop-blur-[25px]'>
-								<ul className='flex list-disc gap-[2rem] font-medium text-[1rem]'>
+							<div className='text-white absolute top-5 right-5 rounded-full px-4 py-2 bg-[#0000004D] backdrop-blur-[25px]'>
+								<ul className='flex list-disc gap-8 font-medium text-base'>
 									{project.tags.map((tag, i) => (
 										<li key={i} className={i === 0 ? 'list-none' : ''}>
 											{tag}
@@ -38,14 +39,14 @@ const Projects = () => {
 								</ul>
 							</div>
 						</div>
-						<h3 className='mt-[1rem] font-semibold text-[3rem] leading-none tracking-tight transition-all duration-300 group-hover:text-[#4A9CF3]'>
+						<h3 className='mt-4 font-semibold text-5xl leading-none tracking-tight transition-all duration-300 group-hover:text-[#4A9CF3]'>
 							{project.title}
 						</h3>
 					</div>
 				))}
 
 			{/* Grid Projects */}
-			<div className='w-full mt-[3rem] grid grid-cols-1 md:grid-cols-2 gap-[1.5rem]'>
+			<div className='w-full mt-12 grid grid-cols-1 md:grid-cols-2 gap-6'>
 				{projects
 					.filter(p => !p.large)
 					.map(project => (
@@ -57,11 +58,14 @@ const Projects = () => {
 									alt={project.title}
 									className='w-full h-auto object-cover rounded-2xl transition-transform duration-500 group-hover:scale-105'
 								/>
-								<div className='w-[4rem] h-[4rem] rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-[1.25rem] left-[1.25rem] cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
-									<FaArrowRightLong className='text-white text-[1.5rem]' />
+								<div
+									className='w-16 h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-5 left-5 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'
+									onClick={() => handleNavigate(project.id)}
+								>
+									<FaArrowRightLong className='text-white text-2xl' />
 								</div>
-								<div className='text-white absolute top-[1.25rem] right-[1.25rem] rounded-full px-[1rem] py-[0.5rem] bg-[#0000004D] backdrop-blur-[25px]'>
-									<ul className='flex list-disc gap-[2rem] font-medium text-[1rem]'>
+								<div className='text-white absolute top-5 right-5 rounded-full px-4 py-2 bg-[#0000004D] backdrop-blur-[25px]'>
+									<ul className='flex list-disc gap-8 font-medium text-base'>
 										{project.tags.map((tag, i) => (
 											<li key={i} className={i === 0 ? 'list-none' : ''}>
 												{tag}
@@ -70,7 +74,7 @@ const Projects = () => {
 									</ul>
 								</div>
 							</div>
-							<h3 className='mt-[1rem] font-semibold text-[2.5rem] leading-none tracking-tight group-hover:text-[#4A9CF3] transition-all duration-300'>
+							<h3 className='mt-4 font-semibold text-4xl leading-none tracking-tight group-hover:text-[#4A9CF3] transition-all duration-300'>
 								{project.title}
 							</h3>
 						</div>

@@ -9,7 +9,7 @@ const HomePage = () => {
 			<Hero />
 			<HeroNext />
 			<Projects />
-			<MyExperience center={'text-center'} size={'text-[3rem]'} />
+			<MyExperience center='text-center' size='text-5xl' />
 		</>
 	)
 }

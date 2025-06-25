@@ -9,12 +9,12 @@ const DesignProductAbout = () => {
 	const [hoverIndex, setHoverIndex] = useState(null)
 
 	return (
-		<div className='mt-[4rem] overflow-hidden'>
-			<h2 className='px-[4rem] text-black font-semibold text-[2.5rem] leading-[100%] tracking-[0] mb-[2rem]'>
+		<div className='mt-16 overflow-hidden'>
+			<h2 className='px-16 text-black font-semibold text-[2.5rem] leading-none tracking-normal mb-8'>
 				Product and experience design projects
 			</h2>
 
-			<div className='flex mt-[3rem]'>
+			<div className='flex mt-12'>
 				{[1, 2].map((_, loopIndex) => (
 					<motion.div
 						key={loopIndex}
@@ -31,7 +31,7 @@ const DesignProductAbout = () => {
 									key={actualIndex}
 									src={isHovered ? image.hoverSrc : image.src}
 									alt={image.alt}
-									className='object-contain pr-20 transition-all duration-300 cursor-pointer h-[3rem]w-auto'
+									className='object-contain pr-20 transition-all duration-300 cursor-pointer h-12 w-auto'
 									onMouseEnter={() => setHoverIndex(actualIndex)}
 									onMouseLeave={() => setHoverIndex(null)}
 								/>
