@@ -1,6 +1,8 @@
 import { FaArrowRightLong } from 'react-icons/fa6'
 import { useNavigate } from 'react-router-dom'
 import { projects } from '../../utils/portfolioProjectsData'
+import { LazyLoadImage } from 'react-lazy-load-image-component'
+import 'react-lazy-load-image-component/src/effects/blur.css'
 
 const Projects = () => {
 	const navigate = useNavigate()
@@ -17,7 +19,7 @@ const Projects = () => {
 				.map(project => (
 					<div key={project.id}>
 						<div className='relative group rounded-2xl overflow-hidden'>
-							<img
+							<LazyLoadImage
 								src={project.img1x}
 								srcSet={`${project.img1x} 1x, ${project.img2x} 2x`}
 								alt={project.title}
@@ -52,7 +54,7 @@ const Projects = () => {
 					.map(project => (
 						<div key={project.id} className='group'>
 							<div className='relative rounded-2xl overflow-hidden'>
-								<img
+								<LazyLoadImage
 									src={project.img1x}
 									srcSet={`${project.img1x} 1x, ${project.img2x} 2x`}
 									alt={project.title}

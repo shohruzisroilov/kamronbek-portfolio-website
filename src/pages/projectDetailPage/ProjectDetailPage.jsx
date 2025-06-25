@@ -3,6 +3,9 @@ import { useParams } from 'react-router-dom'
 import LineComponent from './LineComponent'
 import { projectsDetails } from '../../utils/portfolioProjectsDetailData'
 import aboutBgImage from '../../assets/images/about-bg-image.jpg'
+import { LazyLoadImage } from 'react-lazy-load-image-component'
+import 'react-lazy-load-image-component/src/effects/blur.css'
+import ProjectOneOnbordingSection from './ProjectOneOnbordingSection'
 
 const ProjectDetail = () => {
 	const { id } = useParams()
@@ -24,7 +27,7 @@ const ProjectDetail = () => {
 				className='px-16 pt-36 h-screen w-full bg-cover bg-center text-white flex flex-col items-center justify-start'
 				style={{ backgroundImage: `url(${aboutBgImage})` }}
 			>
-				<img
+				<LazyLoadImage
 					src={project.logo['1x']}
 					srcSet={`${project.logo['1x']} 1x, ${project.logo['2x']} 2x`}
 					alt='Millon hero image'
@@ -34,7 +37,7 @@ const ProjectDetail = () => {
 			{/* Hero image */}
 			<div className='w-full px-16'>
 				<div className={id === 'mobile-nasiya' ? 'mt-[-300px]' : 'mt-[-200px]'}>
-					<img
+					<LazyLoadImage
 						src={project.heroImage['1x']}
 						srcSet={`${project.heroImage['2x']} 1x, ${project.heroImage['2x']} 2x`}
 						alt='Hero image'
@@ -85,7 +88,6 @@ const ProjectDetail = () => {
 							<LineComponent />
 						</React.Fragment>
 					))}
-
 				{/* UserFlow */}
 				<div>
 					<div className='flex gap-6 items-start justify-between'>
@@ -96,7 +98,7 @@ const ProjectDetail = () => {
 							{project.userFlow.description}
 						</p>
 					</div>
-					<img
+					<LazyLoadImage
 						src={project.userFlow.image['1x']}
 						srcSet={`${project.userFlow.image['1x']} 1x, ${project.userFlow.image['2x']} 2x`}
 						alt='User flow diagram'
@@ -106,7 +108,7 @@ const ProjectDetail = () => {
 				<LineComponent />
 				{/* Design Process */}
 				<div>
-					<img
+					<LazyLoadImage
 						src={project.designProcess.image['1x']}
 						srcSet={`${project.designProcess.image['2x']} 1x, ${project.designProcess.image['2x']} 2x`}
 						alt='User flow diagram'
@@ -114,6 +116,8 @@ const ProjectDetail = () => {
 					/>
 				</div>
 				<LineComponent />
+				{/* ProjectOne Onboarding screen section */}
+				{project.id === 'million-tv' && <ProjectOneOnbordingSection />}
 			</div>
 		</>
 	)

@@ -1,3 +1,5 @@
+import { LazyLoadImage } from 'react-lazy-load-image-component'
+import 'react-lazy-load-image-component/src/effects/blur.css'
 import aboutBgImage from '../../assets/images/about-bg-image.jpg'
 import aboutme1x from '../../assets/images/aboutme@1x.png'
 import aboutme2x from '../../assets/images/aboutme@2x.png'
@@ -39,11 +41,11 @@ const AboutHero = () => {
 				</ul>
 			</div>
 
-			<img
+			<LazyLoadImage
 				src={aboutme1x}
 				srcSet={`${aboutme1x} 1x, ${aboutme2x} 2x`}
 				alt='About me'
-				className='w-full max-w-[26.25rem] h-auto object-cover rounded-2xl'
+				className='w-[310px] h-auto object-cover'
 			/>
 		</div>
 	)
