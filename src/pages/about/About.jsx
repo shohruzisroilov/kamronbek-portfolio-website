@@ -7,7 +7,10 @@ const About = () => {
 		<>
 			<AboutHero />
 			<DesignProductAbout />
-			<MyExperience center='text-start' size='text-[2.5rem]' />
+			<MyExperience
+				center='text-start'
+				size='text-2xl md:text-3xl lg:text-[2.5rem]'
+			/>
 		</>
 	)
 }

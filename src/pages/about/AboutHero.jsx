@@ -4,14 +4,15 @@ import 'react-lazy-load-image-component/src/effects/blur.css'
 const AboutHero = () => {
 	return (
 		<div
-			className='px-16 pt-[8.75rem] h-screen w-full bg-cover bg-center text-white flex items-center justify-between gap-6'
-			style={{ backgroundImage: `url('/images/about-bg-image.jpg')` }}
+			className='px-4 md:px-10 lg:px-16 pt-24 md:pt-28 lg:pt-[8.75rem] w-full min-h-screen bg-cover bg-center flex flex-col-reverse lg:flex-row items-start justify-start gap-10 md:gap-14 lg:gap-20'
+			style={{ backgroundImage: `url('/assets/images/about-bg-image.jpg')` }}
 		>
-			<div>
-				<h2 className='text-black font-semibold text-5xl leading-none tracking-normal'>
+			{/* Left - Text Block */}
+			<div className='text-left max-w-3xl mb-10'>
+				<h2 className='text-black font-semibold text-3xl md:text-4xl lg:text-5xl leading-tight'>
 					Hey there, I’m Kamronbek
 				</h2>
-				<ul className='flex flex-col gap-10 mt-6 text-[#464646] font-medium text-xl leading-[160%] tracking-tight'>
+				<ul className='flex flex-col gap-6 mt-6 text-[#464646] font-medium text-base md:text-lg lg:text-xl leading-relaxed tracking-tight'>
 					<li>
 						<p>
 							I am a passionate and detail-oriented UX/UI Designer with over 3
@@ -38,11 +39,12 @@ const AboutHero = () => {
 				</ul>
 			</div>
 
+			{/* Right - Image */}
 			<LazyLoadImage
 				src='/assets/images/aboutme@1x.png'
 				srcSet='/assets/images/aboutme@1x.png 1x, /assets/images/aboutme@2x.png 2x'
 				alt='About me'
-				className='w-[310px] h-auto object-cover'
+				className='w-[250px] md:w-[300px] lg:w-[340px] h-auto object-cover mt-5'
 			/>
 		</div>
 	)

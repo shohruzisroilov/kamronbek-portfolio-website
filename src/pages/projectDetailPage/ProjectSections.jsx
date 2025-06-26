@@ -1,12 +1,8 @@
 import LineComponent from './LineComponent'
 const ProjectSections = ({ sections }) => {
-	const filtered = sections.filter(
-		s => s.id === 'problem' || s.id === 'challenge' || s.id === 'research'
-	)
-
 	return (
 		<>
-			{filtered.map(section => (
+			{sections.map(section => (
 				<div key={section.id}>
 					<div className='flex gap-6 items-start justify-between'>
 						<h2 className='w-2/5 text-black font-semibold text-5xl whitespace-nowrap'>

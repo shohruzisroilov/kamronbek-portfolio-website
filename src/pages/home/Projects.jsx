@@ -12,8 +12,8 @@ const Projects = () => {
 	}
 
 	return (
-		<div className='px-16 w-full' id='projects'>
-			{/* First Project */}
+		<div className='w-full px-4 sm:px-8 lg:px-16' id='projects'>
+			{/* First Large Project */}
 			{projects
 				.filter(p => p.large)
 				.map(project => (
@@ -23,16 +23,20 @@ const Projects = () => {
 								src={project.img1x}
 								srcSet={`${project.img1x} 1x, ${project.img2x} 2x`}
 								alt={project.title}
-								className='w-full h-auto object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
+								className='w-full h-auto max-md:min-h-[265px] object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
 							/>
+
+							{/* Navigate Button */}
 							<div
-								className='w-16 h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-5 left-5 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'
+								className='w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-4 left-4 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'
 								onClick={() => handleNavigate(project.id)}
 							>
-								<FaArrowRightLong className='text-white text-2xl' />
+								<FaArrowRightLong className='text-white text-xl sm:text-2xl' />
 							</div>
-							<div className='text-white absolute top-5 right-5 rounded-full px-4 py-2 bg-[#0000004D] backdrop-blur-[25px]'>
-								<ul className='flex list-disc gap-8 font-medium text-base'>
+
+							{/* Tags */}
+							<div className='text-white absolute top-4 right-4 rounded-full px-3 py-1 sm:px-4 sm:py-2 bg-[#0000004D] backdrop-blur-[25px]'>
+								<ul className='flex flex-wrap gap-4 sm:gap-6 font-medium text-xs sm:text-sm md:text-base'>
 									{project.tags.map((tag, i) => (
 										<li key={i} className={i === 0 ? 'list-none' : ''}>
 											{tag}
@@ -41,14 +45,16 @@ const Projects = () => {
 								</ul>
 							</div>
 						</div>
-						<h3 className='mt-4 font-semibold text-5xl leading-none tracking-tight transition-all duration-300 group-hover:text-[#4A9CF3]'>
+
+						{/* Title */}
+						<h3 className='mt-4 font-semibold text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-tight tracking-tight transition-all duration-300 group-hover:text-[#4A9CF3]'>
 							{project.title}
 						</h3>
 					</div>
 				))}
 
-			{/* Grid Projects */}
-			<div className='w-full mt-12 grid grid-cols-1 md:grid-cols-2 gap-6'>
+			{/* Grid of Smaller Projects */}
+			<div className='w-full mt-10 max-md:mt-8 sm:mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6'>
 				{projects
 					.filter(p => !p.large)
 					.map(project => (
@@ -58,16 +64,20 @@ const Projects = () => {
 									src={project.img1x}
 									srcSet={`${project.img1x} 1x, ${project.img2x} 2x`}
 									alt={project.title}
-									className='w-full h-auto object-cover rounded-2xl transition-transform duration-500 group-hover:scale-105'
+									className='w-full h-auto max-md:min-h-[265px] object-cover rounded-2xl transition-transform duration-500 group-hover:scale-105'
 								/>
+
+								{/* Navigate Button */}
 								<div
-									className='w-16 h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-5 left-5 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'
+									className='w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-4 left-4 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'
 									onClick={() => handleNavigate(project.id)}
 								>
-									<FaArrowRightLong className='text-white text-2xl' />
+									<FaArrowRightLong className='text-white text-xl sm:text-2xl' />
 								</div>
-								<div className='text-white absolute top-5 right-5 rounded-full px-4 py-2 bg-[#0000004D] backdrop-blur-[25px]'>
-									<ul className='flex list-disc gap-8 font-medium text-base'>
+
+								{/* Tags */}
+								<div className='text-white absolute top-4 right-4 rounded-full px-3 py-1 sm:px-4 sm:py-2 bg-[#0000004D] backdrop-blur-[25px]'>
+									<ul className='flex flex-wrap gap-4 sm:gap-6 font-medium text-xs sm:text-sm md:text-base'>
 										{project.tags.map((tag, i) => (
 											<li key={i} className={i === 0 ? 'list-none' : ''}>
 												{tag}
@@ -76,7 +86,9 @@ const Projects = () => {
 									</ul>
 								</div>
 							</div>
-							<h3 className='mt-4 font-semibold text-4xl leading-none tracking-tight group-hover:text-[#4A9CF3] transition-all duration-300'>
+
+							{/* Title */}
+							<h3 className='mt-4 font-semibold text-xl sm:text-2xl md:text-3xl lg:text-4xl leading-tight tracking-tight group-hover:text-[#4A9CF3] transition-all duration-300'>
 								{project.title}
 							</h3>
 						</div>

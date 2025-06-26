@@ -2,18 +2,19 @@ import { Link } from 'react-router-dom'
 
 const Footer = () => {
 	return (
-		<div className='px-16 py-12 flex justify-between items-center'>
+		<div className='w-full px-4 sm:px-8 lg:px-16 py-8 sm:py-10 lg:py-12 flex flex-col md:flex-row justify-between items-center gap-6 sm:gap-8'>
 			{/* Logo */}
 			<Link to='/'>
 				<img
 					src='/assets/images/logo@1x.png'
 					srcSet='/assets/images/logo@1x.png 1x, /assets/images/logo@2x.png 2x'
 					alt='Logo'
-					className='w-[14.375rem] h-[2.3125rem] cursor-pointer'
+					className='w-[9rem] sm:w-[12rem] md:w-[14.375rem] h-auto cursor-pointer'
 				/>
 			</Link>
 
-			<ul className='flex items-center gap-6 text-[#7A7A7A] font-normal text-2xl leading-none tracking-normal'>
+			{/* Social Links */}
+			<ul className='flex flex-wrap justify-center md:justify-end items-center gap-4 sm:gap-6 text-[#7A7A7A] font-normal text-base sm:text-lg md:text-2xl leading-none tracking-normal'>
 				<li>
 					<a
 						href='https://www.linkedin.com/in/kamronbek-saparbaev-08ba26237/'

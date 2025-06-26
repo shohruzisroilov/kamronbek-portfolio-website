@@ -1,8 +1,10 @@
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useEffect, useState } from 'react'
+import { IoMdClose } from 'react-icons/io'
 
 const Header = () => {
 	const [isScrolled, setIsScrolled] = useState(false)
+	const [isMenuOpen, setIsMenuOpen] = useState(false)
 	const location = useLocation()
 
 	useEffect(() => {
@@ -13,94 +15,163 @@ const Header = () => {
 		return () => window.removeEventListener('scroll', handleScroll)
 	}, [])
 
+	const toggleMenu = () => setIsMenuOpen(!isMenuOpen)
+
 	return (
-		<div
-			className={`flex justify-between items-center fixed top-0 right-0 left-0 z-30 transition-all duration-300 ${
-				isScrolled
-					? 'bg-white shadow-md py-5 px-16 text-black'
-					: `bg-transparent py-10 px-16 ${
-							location.pathname !== '/resume' ? 'text-black' : 'text-white'
-					  }`
-			}`}
-		>
-			{/* Navigation */}
-			<nav>
-				<ul className='flex gap-10'>
-					{['about', 'portfolio', 'resume'].map(route => (
-						<li key={route}>
+		<>
+			<header
+				className={`fixed top-0 left-0 right-0 z-30 transition-all duration-300 ${
+					isScrolled
+						? 'bg-white shadow-md py-4 lg:py-5 px-4 lg:px-16 text-black'
+						: `py-4 lg:py-10 px-4 lg:px-16 ${
+								location.pathname !== '/resume' ? 'text-black' : 'text-white'
+						  } bg-white lg:bg-transparent`
+				}`}
+			>
+				<div className='relative flex items-center justify-center max-lg:justify-between'>
+					{/* Left - Navigation */}
+					<nav className='absolute left-0 hidden lg:flex gap-10'>
+						{['about', 'portfolio', 'resume'].map(route => (
 							<NavLink
+								key={route}
 								to={`/${route}`}
 								className={({ isActive }) =>
-									`capitalize font-normal text-xl leading-none tracking-normal transition-colors duration-200 ${
+									`capitalize font-normal text-lg lg:text-xl tracking-normal transition-colors duration-200 ${
 										isActive ? 'text-[#4A9CF3]' : 'hover:text-[#4A9CF3]'
 									}`
 								}
 							>
 								{route}
 							</NavLink>
-						</li>
-					))}
-				</ul>
-			</nav>
+						))}
+					</nav>
 
-			{/* Logo */}
-			<Link to='/'>
-				<img
-					src='/assets/images/logo@1x.png'
-					srcSet='/assets/images/logo@1x.png 1x, /assets/images/logo@2x.png 2x'
-					alt='Logo'
-					className='w-[14.375rem] h-[2.3125rem] cursor-pointer'
-				/>
-			</Link>
+					{/* Humburger Menu - mobile */}
+					<div
+						onClick={toggleMenu}
+						className='bg-[#F4F4F4] p-2 flex items-center justify-center cursor-pointer rounded-xl lg:hidden'
+					>
+						<img
+							src='/assets/svg/humburger-menu.svg'
+							alt='menu'
+							className='w-5 h-5'
+						/>
+					</div>
 
-			{/* Social Media */}
-			<div className='flex items-center gap-4'>
-				<h3 className='font-normal text-xl leading-none tracking-normal'>
-					Find me on:
-				</h3>
-				<ul className='flex gap-6'>
-					<li>
-						<a
-							href='https://www.instagram.com/kamron_03_04?igsh=MTA5dmQ0eHNoY3ZiMQ%3D%3D&utm_source=qr'
-							target='_blank'
-							rel='noopener noreferrer'
+					{/* Center - Logo */}
+					<Link to='/'>
+						<img
+							src='/assets/images/logo@1x.png'
+							srcSet='/assets/images/logo@1x.png 1x, /assets/images/logo@2x.png 2x'
+							alt='Logo'
+							className='w-[230px] max-md:w-[130px] h-auto cursor-pointer'
+						/>
+					</Link>
+
+					{/* Right - Social Media */}
+					<div className='absolute right-0 hidden lg:flex items-center gap-4'>
+						<h3 className='font-normal text-base lg:text-xl'>Find me on:</h3>
+						<ul className='flex gap-4 lg:gap-6'>
+							{[
+								{
+									href: 'https://www.instagram.com/kamron_03_04',
+									src: '/assets/svg/instagram.svg',
+									alt: 'Instagram',
+								},
+								{
+									href: 'https://t.me/Kamronbek_03_04',
+									src: '/assets/svg/telegram.svg',
+									alt: 'Telegram',
+								},
+								{
+									href: 'https://www.linkedin.com/in/kamronbek-saparbaev-08ba26237/',
+									src: '/assets/svg/linkednIn.svg',
+									alt: 'LinkedIn',
+								},
+							].map(({ href, src, alt }) => (
+								<li key={alt}>
+									<a href={href} target='_blank' rel='noopener noreferrer'>
+										<img src={src} alt={alt} className='w-6 h-6' />
+									</a>
+								</li>
+							))}
+						</ul>
+					</div>
+
+					{/* Resume Button */}
+					<a
+						href='/Kamronbek.pdf'
+						download
+						className='bg-[#F4F4F4] text-black px-[12px] py-2 flex items-center justify-center cursor-pointer rounded-xl lg:hidden'
+					>
+						Resume
+					</a>
+				</div>
+			</header>
+
+			{/* Modal for mobile nav */}
+			{isMenuOpen && (
+				<div className='fixed top-0 left-0 right-0 bottom-0 bg-white z-40 p-6 flex flex-col gap-6 animate-fade-in'>
+					{/* Close */}
+					<div className='flex justify-end'>
+						<button
+							className='text-black text-3xl font-bold'
+							onClick={() => setIsMenuOpen(false)}
 						>
-							<img
-								src='/assets/svg/instagram.svg'
-								alt='Instagram'
-								className='w-6 h-6'
-							/>
-						</a>
-					</li>
-					<li>
-						<a
-							href='https://t.me/Kamronbek_03_04'
-							target='_blank'
-							rel='noopener noreferrer'
-						>
-							<img
-								src='/assets/svg/telegram.svg'
-								alt='Telegram'
-								className='w-6 h-6'
-							/>
-						</a>
-					</li>
-					<li>
-						<a
-							href='https://www.linkedin.com/in/kamronbek-saparbaev-08ba26237/'
-							target='_blank'
-							rel='noopener noreferrer'
-						>
-							<img
-								src='/assets/svg/linkednIn.svg'
-								alt='LinkedIn'
-								className='w-6 h-6'
-							/>
-						</a>
-					</li>
-				</ul>
-			</div>
-		</div>
+							<IoMdClose />
+						</button>
+					</div>
+
+					{/* Nav links */}
+					<nav className='flex flex-col items-center gap-4'>
+						{['about', 'portfolio', 'resume'].map(route => (
+							<NavLink
+								key={route}
+								to={`/${route}`}
+								onClick={() => setIsMenuOpen(false)}
+								className={({ isActive }) =>
+									`text-xl font-medium capitalize ${
+										isActive ? 'text-[#4A9CF3]' : 'text-black'
+									}`
+								}
+							>
+								{route}
+							</NavLink>
+						))}
+					</nav>
+
+					{/* Social media */}
+					<div className='flex flex-col items-center gap-2 mt-6'>
+						<h3 className='text-base text-gray-500'>Find me on:</h3>
+						<ul className='flex gap-6'>
+							{[
+								{
+									href: 'https://www.instagram.com/kamron_03_04',
+									src: '/assets/svg/instagram.svg',
+									alt: 'Instagram',
+								},
+								{
+									href: 'https://t.me/Kamronbek_03_04',
+									src: '/assets/svg/telegram.svg',
+									alt: 'Telegram',
+								},
+								{
+									href: 'https://www.linkedin.com/in/kamronbek-saparbaev-08ba26237/',
+									src: '/assets/svg/linkednIn.svg',
+									alt: 'LinkedIn',
+								},
+							].map(({ href, src, alt }) => (
+								<li key={alt}>
+									<a href={href} target='_blank' rel='noopener noreferrer'>
+										<img src={src} alt={alt} className='w-6 h-6' />
+									</a>
+								</li>
+							))}
+						</ul>
+					</div>
+				</div>
+			)}
+		</>
 	)
 }
 

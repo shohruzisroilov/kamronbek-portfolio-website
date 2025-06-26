@@ -19,7 +19,7 @@ export const projects = [
 	},
 	{
 		id: 'ets-international',
-		title: 'ETS International',
+		title: 'ETS international (soon)',
 		img1x: '/assets/images/project3@1x.png',
 		img2x: '/assets/images/project3@2x.png',
 		tags: ['Mobile app', 'Website', 'Admin'],

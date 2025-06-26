@@ -68,7 +68,7 @@ export const projectsDetails = [
 				color: 'text-[#4A9CF3]',
 			},
 			{
-				id: 'research2',
+				id: 'researchtwo',
 				issue: 'Research',
 				title: 'Competetive market analysis',
 				description:
@@ -174,7 +174,7 @@ export const projectsDetails = [
 				color: 'text-[#E21E25]',
 			},
 			{
-				id: 'research2',
+				id: 'researchtwo',
 				issue: 'Research',
 				title: 'Competetive market analysis',
 				description:

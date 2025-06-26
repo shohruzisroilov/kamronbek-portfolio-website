@@ -40,7 +40,15 @@ const ProjectDetail = () => {
 				<ProjectInfoItems infoItems={project.infoItems} />
 				<LineComponent />
 
-				<ProjectSections sections={project.sections} />
+				<ProjectSections
+					sections={project.sections.filter(
+						section =>
+							section.id === 'research' ||
+							section.id === 'challenge' ||
+							section.id === 'problem'
+					)}
+					className='mt-24'
+				/>
 				<LineComponent />
 
 				<UserFlowSection userFlow={project.userFlow} />
@@ -54,12 +62,13 @@ const ProjectDetail = () => {
 				{project.id === 'mobile-nasiya' && <ScreenSectionTwo />}
 
 				{/* Research 2 */}
-				<ProjectSections
-					sections={project.sections.filter(
-						section => section.id === 'research2'
-					)}
-					className='mt-24'
-				/>
+				<div className='mt-12'>
+					<ProjectSections
+						sections={project.sections.filter(
+							section => section.id === 'researchtwo'
+						)}
+					/>
+				</div>
 
 				{/* Special components */}
 				{project.id === 'million-tv' && <TVComparison />}
