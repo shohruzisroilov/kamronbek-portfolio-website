@@ -12,7 +12,7 @@ const Projects = () => {
 	}
 
 	return (
-		<div className='w-full px-4 sm:px-8 lg:px-16' id='projects'>
+		<div className='w-full px-4 sm:px-8 lg:px-16'>
 			{/* First Large Project */}
 			{projects
 				.filter(p => p.large)
@@ -54,7 +54,7 @@ const Projects = () => {
 				))}
 
 			{/* Grid of Smaller Projects */}
-			<div className='w-full mt-10 max-md:mt-8 sm:mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6'>
+			<div className='w-full mt-10 max-md:mt-8 sm:mt-12 grid grid-cols-1 md:grid-cols-2 gap-6'>
 				{projects
 					.filter(p => !p.large)
 					.map(project => (

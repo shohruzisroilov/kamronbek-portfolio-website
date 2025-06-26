@@ -1,13 +1,6 @@
 import { FaMinus } from 'react-icons/fa'
 
 const Hero = () => {
-	const scrollToProjects = () => {
-		const element = document.getElementById('projects')
-		if (element) {
-			element.scrollIntoView({ behavior: 'smooth' })
-		}
-	}
-
 	return (
 		<div className='relative w-full h-screen max-md:h-[500px] overflow-hidden'>
 			<video
@@ -25,34 +18,33 @@ const Hero = () => {
 			</video>
 
 			{/* Content Layer */}
-			<div className='relative z-10 mt-20 max-md:mt-10 flex flex-col items-center justify-center gap-28 max-lg:gap-10 h-full text-white text-start px-4 md:px-16 py-10'>
-				<h1 className='text-white font-blauer font-semibold text-[1.5rem] sm:text-[2rem] md:text-[3rem] lg:text-[4.04625rem] leading-[140%] tracking-normal uppercase text-left'>
-					I’m a Kamronbek <FaMinus className='inline mx-2' />{' '}
+			<div className='relative z-10 flex flex-col justify-center text-white h-full px-4 sm:px-6 lg:px-12 xl:px-16 pt-24 sm:pt-28 gap-14 xl:gap-[120px]'>
+				{/* Title */}
+				<h1 className='font-blauer font-semibold text-[1.5rem] sm:text-[2rem] md:text-[2.5rem] lg:text-[2.8rem] xl:text-[4rem] leading-[140%] tracking-normal uppercase text-left'>
+					I’m a Kamronbek <FaMinus className='inline mx-2' />
 					<span className='text-[#4A9CF3] tracking-wider'>
 						A creative Designer
 					</span>{' '}
-					who creates experiences that are meant to be
-					<span className='text-[#4A9CF3] tracking-wider'> lived.</span>
+					who creates experiences that are meant to be{' '}
+					<span className='text-[#4A9CF3] tracking-wider'>lived.</span>
 				</h1>
 
-				<div className='w-full flex flex-col lg:flex-row justify-between items-start gap-8 max-md:gap-4'>
+				{/* CTA and Description */}
+				<div className='w-full flex flex-col lg:flex-row justify-between items-start gap-8'>
 					{/* Button */}
-					<div
-						className='flex items-center gap-4 cursor-pointer'
-						onClick={scrollToProjects}
-					>
+					<div className='flex items-center gap-4 cursor-pointer'>
 						<img
 							src='/assets/icons/right-arrow.png'
 							alt='right icon'
-							className='w-10 h-10 md:w-20 md:h-20'
+							className='w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16'
 						/>
-						<p className='font-medium text-sm md:text-2xl leading-5 md:leading-9'>
+						<p className='font-medium text-sm sm:text-base md:text-lg lg:text-xl'>
 							View projects
 						</p>
 					</div>
 
 					{/* Description */}
-					<h3 className='font-normal text-sm sm:text-base md:text-lg lg:text-2xl leading-relaxed text-white max-w-4xl'>
+					<h3 className='font-normal text-sm sm:text-base md:text-lg lg:text-xl max-w-4xl leading-relaxed text-white'>
 						Currently working at{' '}
 						<span className='text-[#4A9CF3]'>Tourism Committee</span> as UX/UI
 						Designer and Head of IT department, crafting the design and user

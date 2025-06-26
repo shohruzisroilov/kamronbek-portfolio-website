@@ -36,7 +36,7 @@ const ProjectDetail = () => {
 				heroImage={project.heroImage}
 				id={project.id}
 			/>
-			<div className='w-full px-16'>
+			<div className='w-full px-4 sm:px-6 md:px-10 lg:px-16'>
 				<ProjectInfoItems infoItems={project.infoItems} />
 				<LineComponent />
 
@@ -47,28 +47,25 @@ const ProjectDetail = () => {
 							section.id === 'challenge' ||
 							section.id === 'problem'
 					)}
-					className='mt-24'
 				/>
-				<LineComponent />
 
 				<UserFlowSection userFlow={project.userFlow} />
-				<LineComponent />
 
 				<DesignProcessSection designProcess={project.designProcess} />
-				<LineComponent />
 
 				{/* Screen sections */}
 				{project.id === 'million-tv' && <ScreenSection />}
 				{project.id === 'mobile-nasiya' && <ScreenSectionTwo />}
+				<LineComponent />
 
 				{/* Research 2 */}
-				<div className='mt-12'>
+				<>
 					<ProjectSections
 						sections={project.sections.filter(
 							section => section.id === 'researchtwo'
 						)}
 					/>
-				</div>
+				</>
 
 				{/* Special components */}
 				{project.id === 'million-tv' && <TVComparison />}
@@ -78,9 +75,7 @@ const ProjectDetail = () => {
 						<CompetitiveAnalysis />
 					</>
 				)}
-
 				<LineComponent />
-
 				<PainPointsSection
 					painPoints={project.painPoints}
 					projectId={project.id}

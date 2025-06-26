@@ -1,11 +1,11 @@
 const CompetitiveAnalysis = () => {
 	return (
-		<div>
-			<div className='mt-16 flex items-center justify-between gap-6'>
-				<h2 className='w-2/5 text-[#1E1E1E] font-extrabold text-[40px] leading-[150%] tracking-[-0.88px]'>
+		<div className='mt-16 max-md:mt-8'>
+			<div className='flex flex-col lg:flex-row items-start justify-between gap-6'>
+				<h2 className='lg:w-2/5 text-[#1E1E1E] font-extrabold text-2xl sm:text-3xl lg:text-[40px] leading-tight lg:leading-[150%] tracking-tight lg:tracking-[-0.88px]'>
 					Competitive Analysis
 				</h2>
-				<p className='w-3/5 text-[#1E1E1E] font-medium text-[20px] leading-[160%] tracking-[-0.46px]'>
+				<p className='lg:w-3/5 text-[#1E1E1E] font-medium text-base sm:text-lg lg:text-[20px] leading-relaxed lg:leading-[160%] tracking-tight lg:tracking-[-0.46px]'>
 					Analyze the strengths and weaknesses of key competitors in the
 					e-commerce industry. Identify opportunities for differentiation.
 				</p>
