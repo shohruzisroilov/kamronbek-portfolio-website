@@ -16,10 +16,11 @@ const Hero = () => {
 				loop
 				playsInline
 				preload='auto'
-				poster='/public/assets/images/poster-image.jpg'
+				poster='/assets/images/poster-image.jpg'
 				className='absolute top-0 left-0 w-full h-full object-cover z-[-1]'
 			>
-				<source src='/assets/videos/background.mp4' type='video/mp4' />
+				<source src='/assets/videos/Background.webm' type='video/webm' />
+				<source src='/assets/videos/Background.mp4' type='video/mp4' />
 				Your browser does not support the video tag.
 			</video>
 
