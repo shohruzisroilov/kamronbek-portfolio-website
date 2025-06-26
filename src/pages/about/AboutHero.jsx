@@ -1,14 +1,11 @@
 import { LazyLoadImage } from 'react-lazy-load-image-component'
 import 'react-lazy-load-image-component/src/effects/blur.css'
-import aboutBgImage from '../../assets/images/about-bg-image.jpg'
-import aboutme1x from '../../assets/images/aboutme@1x.png'
-import aboutme2x from '../../assets/images/aboutme@2x.png'
 
 const AboutHero = () => {
 	return (
 		<div
 			className='px-16 pt-[8.75rem] h-screen w-full bg-cover bg-center text-white flex items-center justify-between gap-6'
-			style={{ backgroundImage: `url(${aboutBgImage})` }}
+			style={{ backgroundImage: `url('/images/about-bg-image.jpg')` }}
 		>
 			<div>
 				<h2 className='text-black font-semibold text-5xl leading-none tracking-normal'>
@@ -42,8 +39,8 @@ const AboutHero = () => {
 			</div>
 
 			<LazyLoadImage
-				src={aboutme1x}
-				srcSet={`${aboutme1x} 1x, ${aboutme2x} 2x`}
+				src='/assets/images/aboutme@1x.png'
+				srcSet='/assets/images/aboutme@1x.png 1x, /assets/images/aboutme@2x.png 2x'
 				alt='About me'
 				className='w-[310px] h-auto object-cover'
 			/>

@@ -1,13 +1,6 @@
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 
-import logo1x from '../assets/images/logo@1x.png'
-import logo2x from '../assets/images/logo@2x.png'
-
-import instagramIcon from '../assets/svg/instagram.svg'
-import telegramIcon from '../assets/svg/telegram.svg'
-import linkedInIcon from '../assets/svg/linkednIn.svg'
-
 const Header = () => {
 	const [isScrolled, setIsScrolled] = useState(false)
 	const location = useLocation()
@@ -53,8 +46,8 @@ const Header = () => {
 			{/* Logo */}
 			<Link to='/'>
 				<img
-					src={logo1x}
-					srcSet={`${logo1x} 1x, ${logo2x} 2x`}
+					src='/assets/images/logo@1x.png'
+					srcSet='/assets/images/logo@1x.png 1x, /assets/images/logo@2x.png 2x'
 					alt='Logo'
 					className='w-[14.375rem] h-[2.3125rem] cursor-pointer'
 				/>
@@ -72,7 +65,11 @@ const Header = () => {
 							target='_blank'
 							rel='noopener noreferrer'
 						>
-							<img src={instagramIcon} alt='Instagram' className='w-6 h-6' />
+							<img
+								src='/assets/svg/instagram.svg'
+								alt='Instagram'
+								className='w-6 h-6'
+							/>
 						</a>
 					</li>
 					<li>
@@ -81,7 +78,11 @@ const Header = () => {
 							target='_blank'
 							rel='noopener noreferrer'
 						>
-							<img src={telegramIcon} alt='Telegram' className='w-6 h-6' />
+							<img
+								src='/assets/svg/telegram.svg'
+								alt='Telegram'
+								className='w-6 h-6'
+							/>
 						</a>
 					</li>
 					<li>
@@ -90,7 +91,11 @@ const Header = () => {
 							target='_blank'
 							rel='noopener noreferrer'
 						>
-							<img src={linkedInIcon} alt='LinkedIn' className='w-6 h-6' />
+							<img
+								src='/assets/svg/linkednIn.svg'
+								alt='LinkedIn'
+								className='w-6 h-6'
+							/>
 						</a>
 					</li>
 				</ul>

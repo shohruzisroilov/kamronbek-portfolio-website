@@ -17,7 +17,7 @@ const Projects = () => {
 			{projects
 				.filter(p => p.large)
 				.map(project => (
-					<div key={project.id}>
+					<div key={project.id} className='group'>
 						<div className='relative group rounded-2xl overflow-hidden'>
 							<LazyLoadImage
 								src={project.img1x}

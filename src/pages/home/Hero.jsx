@@ -1,5 +1,3 @@
-import backgroundVideo from '../../assets/videos/background.mp4'
-import rightIcon from '../../assets/icons/right-arrow.png'
 import { FaMinus } from 'react-icons/fa'
 
 const Hero = () => {
@@ -18,9 +16,10 @@ const Hero = () => {
 				loop
 				playsInline
 				preload='auto'
+				poster='/public/assets/images/poster-image.jpg'
 				className='absolute top-0 left-0 w-full h-full object-cover z-[-1]'
 			>
-				<source src={backgroundVideo} type='video/mp4' />
+				<source src='/assets/videos/background.mp4' type='video/mp4' />
 				Your browser does not support the video tag.
 			</video>
 
@@ -41,7 +40,11 @@ const Hero = () => {
 						className='flex items-center gap-4 cursor-pointer'
 						onClick={scrollToProjects}
 					>
-						<img src={rightIcon} alt='right icon' className='w-20 h-20' />
+						<img
+							src='/assets/icons/right-arrow.png'
+							alt='right icon'
+							className='w-20 h-20'
+						/>
 						<p className='font-medium text-2xl leading-9 tracking-normal'>
 							View projects
 						</p>

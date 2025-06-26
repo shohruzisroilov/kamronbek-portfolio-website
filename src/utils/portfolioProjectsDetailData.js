@@ -1,33 +1,14 @@
-// Project one
-import millionLogo1x from '../assets/images/million-logo@1x.png'
-import millionLogo2x from '../assets/images/million-logo@2x.png'
-import heroImage1x from '../assets/images/project1-hero-image-millon@1x.png'
-import heroImage2x from '../assets/images/project1-hero-image-millon@2x.png'
-import userFlow1x from '../assets/images/user-flow@1x.png'
-import userFlow2x from '../assets/images/user-flow@2x.png'
-import designProcess1x from '../assets/images/design-process@1x.png'
-import designProcess2x from '../assets/images/design-process@2x.png'
-// Project two
-import mobilNasiyaLogo1x from '../assets/images/mobil-nasiya-logo@1x.png'
-import mobilNasiyaLogo2x from '../assets/images/mobil-nasiya-logo@2x.png'
-import mobilNasiyaHero1x from '../assets/images/mobil-nasiya-hero@1x.png'
-import mobilNasiyaHero2x from '../assets/images/mobil-nasiya-hero@2x.png'
-import mobilUserFlow1x from '../assets/images/mobil-nasiya-user-flow@1x.png'
-import mobilUserFlow2x from '../assets/images/mobil-nasiya-user-flow@2x.png'
-import mobilDesignProcess1x from '../assets/images/mobil-nasiya-design-process@1x.png'
-import mobilDesignProcess2x from '../assets/images/mobil-nasiya-design-process@2x.png'
-
 export const projectsDetails = [
 	{
 		id: 'million-tv',
 		title: 'Million TV',
 		logo: {
-			'1x': millionLogo1x,
-			'2x': millionLogo2x,
+			'1x': '/assets/images/million-logo@1x.png',
+			'2x': '/assets/images/million-logo@2x.png',
 		},
 		heroImage: {
-			'1x': heroImage1x,
-			'2x': heroImage2x,
+			'1x': '/assets/images/project1-hero-image-millon@1x.png',
+			'2x': '/assets/images/project1-hero-image-millon@2x.png',
 		},
 		infoItems: [
 			{
@@ -70,7 +51,6 @@ export const projectsDetails = [
 					'Platform which will be user friendly, with comfortable colors and design ideas. Do something really helps both users and business as good platform.',
 				color: 'text-[#4A9CF3]',
 			},
-
 			{
 				id: 'challenge',
 				issue: '2. Challenge',
@@ -87,34 +67,54 @@ export const projectsDetails = [
 					'Identify the key factors crucial for its success in the market even when there are lots of competitive platforms.',
 				color: 'text-[#4A9CF3]',
 			},
+			{
+				id: 'research2',
+				issue: 'Research',
+				title: 'Competetive market analysis',
+				description:
+					'The project began with an exploration of current market trends and user needs. I conducted a competetive analysis of three other natural Movie watching apps. All three competitors had varying features and catered to or met diverse needs.',
+				color: 'text-[#4A9CF3]',
+			},
 		],
 		userFlow: {
 			title: 'User flow',
 			description:
 				'I then mapped out the user flow, focusing on the onboarding process for new users.',
 			image: {
-				'1x': userFlow1x,
-				'2x': userFlow2x,
+				'1x': '/assets/images/user-flow@1x.png',
+				'2x': '/assets/images/user-flow@2x.png',
 			},
 		},
 		designProcess: {
 			title: 'Iterate - Empathize - Define - Ideate - Prototype - Test',
 			image: {
-				'1x': designProcess1x,
-				'2x': designProcess2x,
+				'1x': '/assets/images/design-process@1x.png',
+				'2x': '/assets/images/design-process@2x.png',
 			},
+		},
+		painPoints: {
+			title: 'Common pain points',
+			description:
+				'Pain points reveal opportunities for meaningful innovation.',
+			items: [
+				'Simultaneous streaming limited to one device',
+				'Limited brand recognition compared to telecom baked platforms',
+				'Subscription costs can accumulate with multiple add-ons.',
+			],
+			image: '/assets/images/comonPainPointsImageProject1.png',
+			color: 'text-[#4A9CF3]',
 		},
 	},
 	{
 		id: 'mobile-nasiya',
 		title: 'Mobil Nasiya',
 		logo: {
-			'1x': mobilNasiyaLogo1x,
-			'2x': mobilNasiyaLogo2x,
+			'1x': '/assets/images/mobil-nasiya-logo@1x.png',
+			'2x': '/assets/images/mobil-nasiya-logo@2x.png',
 		},
 		heroImage: {
-			'1x': mobilNasiyaHero1x,
-			'2x': mobilNasiyaHero2x,
+			'1x': '/assets/images/mobil-nasiya-hero@1x.png',
+			'2x': '/assets/images/mobil-nasiya-hero@2x.png',
 		},
 		infoItems: [
 			{
@@ -173,22 +173,43 @@ export const projectsDetails = [
 					'I conducted user interviews and competitor analysis. Insights showed that users feared hidden fees and rejection. They needed clarity and transparency.',
 				color: 'text-[#E21E25]',
 			},
+			{
+				id: 'research2',
+				issue: 'Research',
+				title: 'Competetive market analysis',
+				description:
+					'The project began with an exploration of current market trends and user needs. I conducted a competetive analysis of three other natural Movie watching apps. All three competitors had varying features and catered to or met diverse needs.',
+				color: 'text-[#E21E25]',
+			},
 		],
 		userFlow: {
 			title: 'User flow',
 			description:
 				'I then mapped out the user flow, focusing on the onboarding process for new users.',
 			image: {
-				'1x': mobilUserFlow1x,
-				'2x': mobilUserFlow2x,
+				'1x': '/assets/images/mobil-nasiya-user-flow@1x.png',
+				'2x': '/assets/images/mobil-nasiya-user-flow@2x.png',
 			},
 		},
 		designProcess: {
 			title: 'Iterate - Empathize - Define - Ideate - Prototype - Test',
 			image: {
-				'1x': mobilDesignProcess1x,
-				'2x': mobilDesignProcess2x,
+				'1x': '/assets/images/mobil-nasiya-design-process@1x.png',
+				'2x': '/assets/images/mobil-nasiya-design-process@2x.png',
 			},
+		},
+		painPoints: {
+			title: 'Common pain points',
+			description:
+				'Pain points reveal opportunities for meaningful innovation.',
+			items: [
+				'Complicated Checkout Process',
+				'Poor Credit or Installment Flow',
+				'Mobile UX Issues',
+				'Lack of Trust Signals',
+			],
+			image: '/assets/images/comonPainPointsImageProject2.png',
+			color: 'text-[#E21E25]',
 		},
 	},
 ]

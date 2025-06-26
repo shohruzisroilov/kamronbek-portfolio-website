@@ -1,6 +1,4 @@
 import { Link } from 'react-router-dom'
-import logo1x from '../assets/images/logo@1x.png'
-import logo2x from '../assets/images/logo@2x.png'
 
 const Footer = () => {
 	return (
@@ -8,8 +6,8 @@ const Footer = () => {
 			{/* Logo */}
 			<Link to='/'>
 				<img
-					src={logo1x}
-					srcSet={`${logo1x} 1x, ${logo2x} 2x`}
+					src='/assets/images/logo@1x.png'
+					srcSet='/assets/images/logo@1x.png 1x, /assets/images/logo@2x.png 2x'
 					alt='Logo'
 					className='w-[14.375rem] h-[2.3125rem] cursor-pointer'
 				/>

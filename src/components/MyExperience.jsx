@@ -1,4 +1,3 @@
-import resumeIcons from '../assets/svg/resume-icon.svg'
 import { experiences } from '../utils/myExperiencesData'
 import Questions from './Questions'
 
@@ -39,7 +38,11 @@ const MyExperience = ({ center, size }) => {
 				className='mt-10 flex items-center justify-center'
 			>
 				<button className='bg-[#4A9CF3] w-80 h-18 rounded-full px-6 py-4 flex items-center justify-center gap-2 text-white font-medium text-2xl leading-9 transition-all duration-300 hover:scale-105 hover:shadow-xl cursor-pointer'>
-					<img src={resumeIcons} alt='resume icon' className='w-10 h-10' />
+					<img
+						src='/assets/svg/resume-icon.svg'
+						alt='resume icon'
+						className='w-10 h-10'
+					/>
 					My Resume
 				</button>
 			</a>
