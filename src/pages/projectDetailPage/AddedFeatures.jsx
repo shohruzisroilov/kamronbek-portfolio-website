@@ -18,20 +18,20 @@ const AddedFeatures = ({ addedFeatures }) => {
 
 						{/* If only simple description exists */}
 						{feature.description && !feature.purpose ? (
-							<p className='text-black font-medium text-sm sm:text-base md:text-lg lg:text-xl'>
+							<p className='text-black font-normal text-sm sm:text-base md:text-lg lg:text-xl'>
 								{feature.description}
 							</p>
 						) : (
 							// If it's a detailed feature (with purpose, uiComponent, benefits)
 							<div className='flex flex-col gap-2'>
 								<p className='text-black text-base sm:text-lg'>
-									<strong>Purpose:</strong> {feature.purpose}
+									Purpose: {feature.purpose}
 								</p>
 								<p className='text-black text-base sm:text-lg'>
-									<strong>UI Component:</strong> {feature.uiComponent}
+									UI Component: {feature.uiComponent}
 								</p>
 								<p className='text-black text-base sm:text-lg'>
-									<strong>Benefits:</strong> {feature.benefits}
+									Benefits: {feature.benefits}
 								</p>
 							</div>
 						)}
