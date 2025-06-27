@@ -30,7 +30,7 @@ const Hero = () => {
 				</h1>
 
 				{/* CTA and Description */}
-				<div className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 md:gap-8'>
+				<div className='w-full flex flex-col xl:flex-row justify-between items-start gap-4 md:gap-8'>
 					{/* Button */}
 					<div className='flex items-center gap-4 cursor-pointer'>
 						<img
