@@ -6,7 +6,9 @@ const ProjectHero = ({ logo, heroImage, id }) => {
 			{/* Background section with logo */}
 			<div
 				className='px-4 sm:px-6 md:px-10 lg:px-16 pt-24 sm:pt-28 md:pt-32 lg:pt-36 min-h-[400px] sm:min-h-[500px] md:min-h-[600px] lg:min-h-screen w-full bg-cover bg-center text-white flex flex-col items-center justify-start'
-				style={{ backgroundImage: `url('/assets/images/about-bg-image.jpg')` }}
+				style={{
+					backgroundImage: `url('https://res.cloudinary.com/dj3epjudt/image/upload/v1750998964/xnn9aq7cylqthcsptcf2.jpg')`,
+				}}
 			>
 				<LazyLoadImage
 					src={logo?.['1x']}

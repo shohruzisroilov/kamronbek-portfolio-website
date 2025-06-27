@@ -3,12 +3,12 @@ export const projectsDetails = [
 		id: 'million-tv',
 		title: 'Million TV',
 		logo: {
-			'1x': '/assets/images/million-logo@1x.png',
-			'2x': '/assets/images/million-logo@2x.png',
+			'1x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1750999148/ut0gnkmpto0x7qh2e3uv.png',
+			'2x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1750999147/p63th7vrmq7q0gacnlft.png',
 		},
 		heroImage: {
-			'1x': '/assets/images/project1-hero-image-millon@1x.png',
-			'2x': '/assets/images/project1-hero-image-millon@2x.png',
+			'1x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1750999220/ft2mqn6ojwtucudzn7hw.png',
+			'2x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1750999220/ft2mqn6ojwtucudzn7hw.png',
 		},
 		infoItems: [
 			{
@@ -109,12 +109,12 @@ export const projectsDetails = [
 		id: 'mobile-nasiya',
 		title: 'Mobil Nasiya',
 		logo: {
-			'1x': '/assets/images/mobil-nasiya-logo@1x.png',
-			'2x': '/assets/images/mobil-nasiya-logo@2x.png',
+			'1x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1750999295/lqibnzbh5aw7fvet05lj.png',
+			'2x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1750999294/xrq5ieghor2oyoik3spp.png',
 		},
 		heroImage: {
-			'1x': '/assets/images/mobil-nasiya-hero@1x.png',
-			'2x': '/assets/images/mobil-nasiya-hero@2x.png',
+			'1x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1750999360/ohekyufei1fohizmcsyl.png',
+			'2x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1750999360/p2yki2x1wteavha4p9dx.png',
 		},
 		infoItems: [
 			{

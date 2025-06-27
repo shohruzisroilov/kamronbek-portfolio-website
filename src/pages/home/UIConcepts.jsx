@@ -2,10 +2,34 @@ import { LazyLoadImage } from 'react-lazy-load-image-component'
 import 'react-lazy-load-image-component/src/effects/blur.css'
 
 const images = [
-	'ui-concepts-image1',
-	'ui-concepts-image2',
-	'ui-concepts-image3',
-	'ui-concepts-image4',
+	{
+		id: 'ui-concepts-image1',
+		img1x:
+			'https://res.cloudinary.com/dj3epjudt/image/upload/v1750997642/rpbbn9aqigrp1kltr1bm.png',
+		img2x:
+			'https://res.cloudinary.com/dj3epjudt/image/upload/v1750997642/kqvn91s3a8bnhnwsebzj.png',
+	},
+	{
+		id: 'ui-concepts-image2',
+		img1x:
+			'https://res.cloudinary.com/dj3epjudt/image/upload/v1750997858/i7nxipqza6b4c8pwhmat.png',
+		img2x:
+			'https://res.cloudinary.com/dj3epjudt/image/upload/v1750997857/ufx2mehrukxlb19b8bga.png',
+	},
+	{
+		id: 'ui-concepts-image3',
+		img1x:
+			'https://res.cloudinary.com/dj3epjudt/image/upload/v1750997988/wtl3tigxd4jn2y6vo5z4.png',
+		img2x:
+			'https://res.cloudinary.com/dj3epjudt/image/upload/v1750997988/gasjof5mmbe3jacwyc4b.png',
+	},
+	{
+		id: 'ui-concepts-image4',
+		img1x:
+			'https://res.cloudinary.com/dj3epjudt/image/upload/v1750998052/sq2knpg1w6serpiubjhk.png',
+		img2x:
+			'https://res.cloudinary.com/dj3epjudt/image/upload/v1750998052/ysfrhl6tbxjztjy7pxxj.png',
+	},
 ]
 
 const UIConcepts = () => {
@@ -16,14 +40,13 @@ const UIConcepts = () => {
 			</h2>
 
 			<div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-10 mt-6 md:mt-12'>
-				{images.map((name, index) => (
+				{images.map((img, index) => (
 					<LazyLoadImage
-						key={index}
-						src={`/assets/images/${name}@1x.png`}
-						srcSet={`/assets/images/${name}@1x.png 1x, /assets/images/${name}@2x.png 2x`}
+						key={img.id}
+						src={img.img1x}
+						srcSet={`${img.img1x} 1x, ${img.img2x} 2x`}
 						alt={`UI Concept ${index + 1}`}
 						className='w-full h-auto object-contain rounded-xl transition-transform duration-300 hover:scale-[1.02]'
-						effect='blur'
 					/>
 				))}
 			</div>

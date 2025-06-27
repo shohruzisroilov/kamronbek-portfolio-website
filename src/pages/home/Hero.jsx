@@ -18,7 +18,7 @@ const Hero = () => {
 			</video>
 
 			{/* Content Layer */}
-			<div className='relative z-10 flex flex-col justify-center text-white h-full px-4 sm:px-6 lg:px-12 xl:px-16 pt-24 sm:pt-28 gap-14 xl:gap-[120px]'>
+			<div className='relative z-10 flex flex-col justify-center text-white h-full px-4 sm:px-6 lg:px-12 xl:px-16 pt-24 sm:pt-28 gap-4 lg:gap-14 xl:gap-[120px]'>
 				{/* Title */}
 				<h1 className='font-blauer font-semibold text-[1.5rem] sm:text-[2rem] md:text-[2.5rem] lg:text-[2.8rem] xl:text-[4rem] leading-[140%] tracking-normal uppercase text-left'>
 					I’m a Kamronbek <FaMinus className='inline mx-2' />
@@ -30,7 +30,7 @@ const Hero = () => {
 				</h1>
 
 				{/* CTA and Description */}
-				<div className='w-full flex flex-col lg:flex-row justify-between items-start gap-8'>
+				<div className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 md:gap-8'>
 					{/* Button */}
 					<div className='flex items-center gap-4 cursor-pointer'>
 						<img
@@ -38,7 +38,7 @@ const Hero = () => {
 							alt='right icon'
 							className='w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16'
 						/>
-						<p className='font-medium text-sm sm:text-base md:text-lg lg:text-xl'>
+						<p className='font-medium text-sm sm:text-base md:text-lg lg:text-xl '>
 							View projects
 						</p>
 					</div>
