@@ -30,7 +30,7 @@ const LearnedSection = ({ data }) => {
 						</h3>
 					)}
 
-					<p className='text-[#464646] font-normal text-base sm:text-lg leading-relaxed whitespace-pre-line'>
+					<p className='text-[#464646] font-normal text-base md:text-xl leading-relaxed whitespace-pre-line'>
 						{data.description}
 					</p>
 				</div>

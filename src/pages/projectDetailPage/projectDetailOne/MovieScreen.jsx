@@ -10,7 +10,7 @@ const MovieScreen = () => {
 						<span className='text-[#03A9F4]'>Movie</span> screens <br /> and{' '}
 						<span className='text-[#03A9F4]'>Stories</span>
 					</h2>
-					<p className='w-full lg:w-1/2 text-[#464646] font-normal text-base sm:text-lg md:text-xl leading-relaxed sm:leading-[160%]'>
+					<p className='w-full lg:w-1/2 text-[#464646] font-medium text-base sm:text-lg md:text-xl leading-relaxed sm:leading-[160%]'>
 						Stories give fresh movies and serials to watch. Make choice from
 						popular movies for having a good{' '}
 						<span className='text-[#03A9F4]'>recommendation</span> while using

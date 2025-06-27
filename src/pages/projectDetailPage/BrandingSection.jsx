@@ -10,7 +10,7 @@ const BrandingSection = ({ branding }) => {
 
 				<div className='w-full lg:w-1/2 flex flex-col gap-4'>
 					<h3
-						className={`text-black text-base sm:text-lg md:text-xl lg:text-2xl`}
+						className={`text-black font-medium text-base sm:text-lg md:text-xl`}
 					>
 						{branding.description}
 					</h3>

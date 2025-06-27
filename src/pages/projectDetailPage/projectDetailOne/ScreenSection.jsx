@@ -9,7 +9,7 @@ const ScreenSection = () => {
 					<span className='text-[#03A9F4]'>Onboarding</span> screens, choosing{' '}
 					<span className='text-[#03A9F4]'>language</span>
 				</h2>
-				<p className='w-full lg:w-1/2 text-[#464646] font-normal text-base sm:text-lg md:text-xl leading-relaxed sm:leading-[160%]'>
+				<p className='w-full lg:w-1/2 text-[#464646] font-medium text-base sm:text-lg md:text-xl leading-relaxed sm:leading-[160%]'>
 					The user should choose{' '}
 					<span className='text-[#03A9F4]'>language</span> and make choice from
 					popular movies for having a good{' '}

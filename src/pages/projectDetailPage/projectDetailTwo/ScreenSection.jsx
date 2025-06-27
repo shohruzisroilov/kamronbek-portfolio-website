@@ -8,7 +8,7 @@ const ScreenSectionTwo = () => {
 				<h2 className='w-full lg:w-1/2 text-[#E21E25] font-semibold text-2xl sm:text-3xl md:text-4xl lg:text-[48px] leading-snug sm:leading-tight lg:leading-[140%] tracking-normal'>
 					Mobile app screens
 				</h2>
-				<p className='w-full lg:w-1/2 text-[#464646] font-normal text-base sm:text-lg md:text-xl leading-relaxed sm:leading-[160%]'>
+				<p className='w-full lg:w-1/2 text-[#464646] font-medium text-base sm:text-lg md:text-xl leading-relaxed sm:leading-[160%]'>
 					Users can easily find out electronic device for them because of{' '}
 					<span className='text-[#E21E25]'>smart filter and search</span> and
 					comparison to other prices.

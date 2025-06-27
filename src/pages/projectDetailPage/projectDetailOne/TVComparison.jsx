@@ -59,7 +59,7 @@ const TVComparison = () => {
 							<h3 className='text-[#4A9CF3] font-medium text-sm sm:text-lg md:text-xl uppercase'>
 								STRENGTHS
 							</h3>
-							<ul className='list-disc mt-3 ml-4 text-gray-800 text-sm sm:text-base leading-relaxed'>
+							<ul className='list-disc mt-3 ml-4 text-gray-800 text-sm sm:text-base md:text- leading-relaxed'>
 								{tv.strengths.map((point, idx) => (
 									<li key={idx}>{point}</li>
 								))}
