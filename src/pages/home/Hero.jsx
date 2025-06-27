@@ -9,7 +9,7 @@ const Hero = () => {
 				loop
 				playsInline
 				preload='auto'
-				poster='/assets/images/poster-image.jpg'
+				poster='https://res.cloudinary.com/dj3epjudt/image/upload/v1750998139/owkxeuyaflmy4cjewlld.jpg'
 				className='absolute top-0 left-0 w-full h-full object-cover z-[-1]'
 			>
 				<source src='/assets/videos/Background.webm' type='video/webm' />

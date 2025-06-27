@@ -1,3 +1,5 @@
+import { LazyLoadImage } from 'react-lazy-load-image-component'
+
 const CompetitiveAnalysis = () => {
 	return (
 		<div className='mt-16 max-md:mt-8'>
@@ -10,10 +12,14 @@ const CompetitiveAnalysis = () => {
 					e-commerce industry. Identify opportunities for differentiation.
 				</p>
 			</div>
-			<img
-				src='/assets/images/analysis-image-project2.png'
+			<LazyLoadImage
 				alt='analysis image'
 				className='w-full h-auto object-contain mt-10'
+				src='https://res.cloudinary.com/dj3epjudt/image/upload/v1751026226/bhtrxdwnkkvauskmncr6.png'
+				srcSet='
+        https://res.cloudinary.com/dj3epjudt/image/upload/v1751026226/bhtrxdwnkkvauskmncr6.png 1x,
+        https://res.cloudinary.com/dj3epjudt/image/upload/v1751026226/eimksgble3bahfggrvdw.png 2x
+      '
 			/>
 		</div>
 	)

@@ -105,15 +105,15 @@ export const projectsDetails = [
 			description:
 				'I then mapped out the user flow, focusing on the onboarding process for new users.',
 			image: {
-				'1x': '/assets/images/user-flow@1x.png',
-				'2x': '/assets/images/user-flow@2x.png',
+				'1x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1751026626/xz8mjk1bxjfj4lnfeywt.png',
+				'2x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1751026627/ebbchq1fwulwjbvfk812.png',
 			},
 		},
 		designProcess: {
 			title: 'Iterate - Empathize - Define - Ideate - Prototype - Test',
 			image: {
-				'1x': '/assets/images/design-process@1x.png',
-				'2x': '/assets/images/design-process@2x.png',
+				'1x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1751026691/w7uuryr57wpdop68bk9l.png',
+				'2x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1751026691/r5bcinffjobpizqfrczo.png',
 			},
 		},
 		painPoints: {
@@ -125,7 +125,8 @@ export const projectsDetails = [
 				'Limited brand recognition compared to telecom baked platforms',
 				'Subscription costs can accumulate with multiple add-ons.',
 			],
-			image: '/assets/images/comonPainPointsImageProject1.png',
+			image:
+				'https://res.cloudinary.com/dj3epjudt/image/upload/v1751026913/p94cuacviysf9aoqkcvu.png',
 			color: 'text-[#4A9CF3]',
 		},
 		branding: {
@@ -288,15 +289,15 @@ export const projectsDetails = [
 			description:
 				'I then mapped out the user flow, focusing on the onboarding process for new users.',
 			image: {
-				'1x': '/assets/images/mobil-nasiya-user-flow@1x.png',
-				'2x': '/assets/images/mobil-nasiya-user-flow@2x.png',
+				'1x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1751026747/bwmlsvvjab21b7eop7hl.png',
+				'2x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1751026747/jjrirz2jlryeeekidkw9.png',
 			},
 		},
 		designProcess: {
 			title: 'Iterate - Empathize - Define - Ideate - Prototype - Test',
 			image: {
-				'1x': '/assets/images/mobil-nasiya-design-process@1x.png',
-				'2x': '/assets/images/mobil-nasiya-design-process@2x.png',
+				'1x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1751026866/uptwdcisqdodptystetp.png',
+				'2x': 'https://res.cloudinary.com/dj3epjudt/image/upload/v1751026866/uoyedthvdzgeeqdrsqms.png',
 			},
 		},
 		painPoints: {
@@ -309,7 +310,8 @@ export const projectsDetails = [
 				'Mobile UX Issues',
 				'Lack of Trust Signals',
 			],
-			image: '/assets/images/comonPainPointsImageProject2.png',
+			image:
+				'https://res.cloudinary.com/dj3epjudt/image/upload/v1751026913/qa8jjs3fnxxvyxajddlo.png',
 			color: 'text-[#E21E25]',
 		},
 		branding: {

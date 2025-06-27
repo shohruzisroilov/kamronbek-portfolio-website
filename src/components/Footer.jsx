@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 
 const Footer = () => {
 	return (
-		<div className='w-full px-4 sm:px-8 lg:px-16 py-8 sm:py-10 lg:py-12 flex flex-col md:flex-row justify-between items-center gap-6 sm:gap-8'>
+		<div className='w-full px-4 sm:px-8 lg:px-16 py-8 sm:py-10 lg:py-12 flex flex-col md:flex-row justify-between items-center gap-6 sm:gap-8 bg-[#F9F9F9]'>
 			{/* Logo */}
 			<Link to='/'>
 				<img

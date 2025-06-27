@@ -18,8 +18,8 @@ const ScreenSection = () => {
 				</p>
 			</div>
 			<LazyLoadImage
-				src='/assets/images/onboarding1x.png'
-				srcSet='/assets/images/onboarding1x.png 1x, /assets/images/onboarding2x.png 2x'
+				src='https://res.cloudinary.com/dj3epjudt/image/upload/v1751025897/ezz3xjmhtloo8uxlvsug.png'
+				srcSet='https://res.cloudinary.com/dj3epjudt/image/upload/v1751025897/ezz3xjmhtloo8uxlvsug.png 1x, https://res.cloudinary.com/dj3epjudt/image/upload/v1751025898/qn01ggi4dnwmnbtvnky7.png 2x'
 				alt='User flow diagram'
 				className='mt-8 max-md:mt-6 w-full h-auto object-contain'
 			/>

@@ -2,7 +2,7 @@ import { FaArrowRightLong } from 'react-icons/fa6'
 
 const Questions = () => {
 	return (
-		<div className='w-full mt-16 mb-16 sm:mb-20 bg-[#4A9CF3] rounded-2xl sm:rounded-3xl px-4 py-10 sm:p-10 lg:p-16 flex flex-col lg:flex-row justify-between items-start gap-8 sm:gap-10 transition-all duration-300'>
+		<div className='w-full mt-16 mb-16 sm:mb-20 bg-[#4A9CF3] rounded-2xl sm:rounded-3xl px-4 py-10 sm:p-10 lg:p-16 flex flex-col lg:flex-row justify-between items-start md:items-center gap-8 sm:gap-10 transition-all duration-300'>
 			{/* Text section */}
 			<div className='flex flex-col gap-3 sm:gap-4 text-left'>
 				<h2 className='text-white font-semibold text-xl sm:text-2xl md:text-3xl lg:text-[2.25rem] leading-tight sm:leading-[2.5rem] lg:leading-[3rem]'>
