@@ -11,11 +11,13 @@ const ProjectSections = ({ sections }) => {
 						</h2>
 
 						<div className='lg:w-3/5 flex flex-col gap-3'>
-							<h3
-								className={`${section.color} uppercase text-base sm:text-lg md:text-xl`}
-							>
-								{section.title}
-							</h3>
+							{section.title && (
+								<h3
+									className={`${section.color} uppercase text-base sm:text-lg md:text-xl`}
+								>
+									{section.title}
+								</h3>
+							)}
 							<p className='text-[#464646] text-base sm:text-lg md:text-xl leading-relaxed'>
 								{section.description}
 							</p>
