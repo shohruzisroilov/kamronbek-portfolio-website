@@ -1,6 +1,7 @@
 import { FaArrowRightLong } from 'react-icons/fa6'
 import { projects } from '../../utils/portfolioProjectsData'
 import CustomImage from '../../components/CustomImage'
+import { Link } from 'react-router-dom'
 
 const Projects = () => {
 	return (
@@ -19,9 +20,11 @@ const Projects = () => {
 							/>
 
 							{/* Navigate Button */}
-							<div className='w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-4 left-4 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
-								<FaArrowRightLong className='text-white text-xl sm:text-2xl' />
-							</div>
+							<Link to={`/portfolio/${project.id}`}>
+								<div className='w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-4 left-4 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
+									<FaArrowRightLong className='text-white text-xl sm:text-2xl' />
+								</div>
+							</Link>
 
 							{/* Tags */}
 							<div className='text-white absolute top-4 right-4 rounded-full px-3 py-1 sm:px-4 sm:py-2 bg-[#0000004D] backdrop-blur-[25px]'>
@@ -57,9 +60,11 @@ const Projects = () => {
 								/>
 
 								{/* Navigate Button */}
-								<div className='w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-4 left-4 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
-									<FaArrowRightLong className='text-white text-xl sm:text-2xl' />
-								</div>
+								<Link to={`/portfolio/${project.id}`}>
+									<div className='w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-4 left-4 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
+										<FaArrowRightLong className='text-white text-xl sm:text-2xl' />
+									</div>
+								</Link>
 
 								{/* Tags */}
 								<div className='text-white absolute top-4 right-4 rounded-full px-3 py-1 sm:px-4 sm:py-2 bg-[#0000004D] backdrop-blur-[25px]'>
