@@ -1,4 +1,4 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
+import CustomImage from '../../../components/CustomImage'
 import LineComponent from '../LineComponent'
 
 const MovieScreen = () => {
@@ -17,12 +17,17 @@ const MovieScreen = () => {
 						application.
 					</p>
 				</div>
-				<LazyLoadImage
-					src='https://res.cloudinary.com/dj3epjudt/image/upload/v1751003464/kbnejaamqdb5r7nghm1q.png'
-					srcSet='https://res.cloudinary.com/dj3epjudt/image/upload/v1751003464/kbnejaamqdb5r7nghm1q.png 1x, https://res.cloudinary.com/dj3epjudt/image/upload/v1751003464/s9ivshh7cylmmxzxthus.png 2x'
-					alt='User flow diagram'
-					className='mt-8 max-md:mt-6 w-full h-auto object-contain'
-				/>
+
+				<div className='mt-8 sm:mt-10 lg:mt-16'>
+					<CustomImage
+						src='https://res.cloudinary.com/dj3epjudt/image/upload/v1751003464/kbnejaamqdb5r7nghm1q.png'
+						alt='User flow diagram'
+						imageClassName='mt-8 max-md:mt-6 w-full h-auto object-contain'
+						wrapperClassName='w-full'
+						widths={[480, 768, 1280, 1536, 1920]} // Rasm o'lchamlari
+						sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px' // Ekran o'lchamiga qarab
+					/>
+				</div>
 			</div>
 			<LineComponent />
 		</>

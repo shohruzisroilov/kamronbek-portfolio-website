@@ -1,4 +1,4 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
+import CustomImage from '../../components/CustomImage'
 
 const ProjectHero = ({ logo, heroImage, id }) => {
 	return (
@@ -10,11 +10,14 @@ const ProjectHero = ({ logo, heroImage, id }) => {
 					backgroundImage: `url('https://res.cloudinary.com/dj3epjudt/image/upload/v1750998964/xnn9aq7cylqthcsptcf2.jpg')`,
 				}}
 			>
-				<LazyLoadImage
+				{/* Center the logo */}
+				<CustomImage
 					src={logo?.['1x']}
-					srcSet={`${logo?.['1x']} 1x, ${logo?.['2x']} 2x`}
 					alt='Project logo'
-					className='w-[40vw] mt-[100px]'
+					imageClassName='w-[40vw] mx-auto mt-[100px]' // Adjusted size and centered with mx-auto
+					wrapperClassName='w-full'
+					widths={[480, 768, 1280, 1536, 1920]}
+					sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px'
 				/>
 			</div>
 
@@ -27,11 +30,13 @@ const ProjectHero = ({ logo, heroImage, id }) => {
 							: 'mt-[-120px] sm:mt-[-160px] md:mt-[-200px] lg:mt-[-240px]'
 					}`}
 				>
-					<LazyLoadImage
+					<CustomImage
 						src={heroImage['1x']}
-						srcSet={`${heroImage['1x']} 1x, ${heroImage['2x']} 2x`}
 						alt='Hero image'
-						className='w-full h-auto'
+						imageClassName='w-full h-auto'
+						wrapperClassName='w-full'
+						widths={[480, 768, 1280, 1536, 1920]}
+						sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px'
 					/>
 				</div>
 			</div>

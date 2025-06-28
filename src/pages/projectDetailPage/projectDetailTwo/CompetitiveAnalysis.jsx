@@ -1,4 +1,4 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
+import CustomImage from '../../../components/CustomImage'
 
 const CompetitiveAnalysis = () => {
 	return (
@@ -12,15 +12,16 @@ const CompetitiveAnalysis = () => {
 					e-commerce industry. Identify opportunities for differentiation.
 				</p>
 			</div>
-			<LazyLoadImage
-				alt='analysis image'
-				className='w-full h-auto object-contain mt-10'
-				src='https://res.cloudinary.com/dj3epjudt/image/upload/v1751026226/bhtrxdwnkkvauskmncr6.png'
-				srcSet='
-        https://res.cloudinary.com/dj3epjudt/image/upload/v1751026226/bhtrxdwnkkvauskmncr6.png 1x,
-        https://res.cloudinary.com/dj3epjudt/image/upload/v1751026226/eimksgble3bahfggrvdw.png 2x
-      '
-			/>
+			<div className='mt-10'>
+				<CustomImage
+					src='https://res.cloudinary.com/dj3epjudt/image/upload/v1751026226/bhtrxdwnkkvauskmncr6.png'
+					alt='Analysis image'
+					imageClassName='w-full h-auto object-contain'
+					wrapperClassName='w-full'
+					widths={[480, 768, 1280, 1536, 1920]} // Rasm o'lchamlari
+					sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px' // Ekran o'lchamiga qarab
+				/>
+			</div>
 		</div>
 	)
 }

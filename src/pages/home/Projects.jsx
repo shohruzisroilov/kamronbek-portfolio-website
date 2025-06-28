@@ -1,8 +1,7 @@
 import { FaArrowRightLong } from 'react-icons/fa6'
 import { useNavigate } from 'react-router-dom'
 import { projects } from '../../utils/portfolioProjectsData'
-import { LazyLoadImage } from 'react-lazy-load-image-component'
-import 'react-lazy-load-image-component/src/effects/blur.css'
+import CustomImage from '../../components/CustomImage'
 
 const Projects = () => {
 	const navigate = useNavigate()
@@ -19,11 +18,11 @@ const Projects = () => {
 				.map(project => (
 					<div key={project.id} className='group'>
 						<div className='relative group rounded-2xl overflow-hidden'>
-							<LazyLoadImage
-								src={project.img1x}
-								srcSet={`${project.img1x} 1x, ${project.img2x} 2x`}
+							<CustomImage
+								src={project.img}
 								alt={project.title}
-								className='w-full h-auto max-md:min-h-[265px] object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
+								imageClassName='w-full h-auto object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
+								wrapperClassName='w-full'
 							/>
 
 							{/* Navigate Button */}
@@ -60,11 +59,11 @@ const Projects = () => {
 					.map(project => (
 						<div key={project.id} className='group'>
 							<div className='relative rounded-2xl overflow-hidden'>
-								<LazyLoadImage
-									src={project.img1x}
-									srcSet={`${project.img1x} 1x, ${project.img2x} 2x`}
+								<CustomImage
+									src={project.img}
 									alt={project.title}
-									className='w-full h-auto max-md:min-h-[265px] object-cover rounded-2xl transition-transform duration-500 group-hover:scale-105'
+									imageClassName='w-full h-auto object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
+									wrapperClassName='w-full'
 								/>
 
 								{/* Navigate Button */}

@@ -1,4 +1,4 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
+import CustomImage from '../../../components/CustomImage'
 
 const SmartTV = () => {
 	return (
@@ -13,12 +13,17 @@ const SmartTV = () => {
 					other devices.
 				</p>
 			</div>
-			<LazyLoadImage
-				src='https://res.cloudinary.com/dj3epjudt/image/upload/v1751004529/klu6qihvtpjyt1wvlfeo.png'
-				srcSet='https://res.cloudinary.com/dj3epjudt/image/upload/v1751004529/klu6qihvtpjyt1wvlfeo.png 1x, https://res.cloudinary.com/dj3epjudt/image/upload/v1751004539/pntbsmjdsxhbawpznkhf.png 2x'
-				alt='User flow diagram'
-				className='mt-8 max-md:mt-6 w-full h-auto object-contain'
-			/>
+
+			<div className='mt-8 sm:mt-10 lg:mt-16'>
+				<CustomImage
+					src='https://res.cloudinary.com/dj3epjudt/image/upload/v1751004529/klu6qihvtpjyt1wvlfeo.png'
+					alt='User flow diagram'
+					imageClassName='mt-8 max-md:mt-6 w-full h-auto object-contain'
+					wrapperClassName='w-full'
+					widths={[480, 768, 1280, 1536, 1920]} // Rasm o'lchamlari
+					sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px' // Ekran o'lchamiga qarab
+				/>
+			</div>
 		</div>
 	)
 }

@@ -1,4 +1,4 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
+import CustomImage from '../../components/CustomImage'
 
 const BrandingSection = ({ branding }) => {
 	return (
@@ -18,11 +18,13 @@ const BrandingSection = ({ branding }) => {
 			</div>
 
 			<div className='mt-8 sm:mt-10 lg:mt-16'>
-				<LazyLoadImage
+				<CustomImage
 					src={branding.image['1x']}
-					srcSet={`${branding.image['1x']} 1x, ${branding.image['2x']} 2x`}
-					alt='pain image'
-					className='w-full h-auto object-contain'
+					alt='Pain Image'
+					imageClassName='w-full h-auto object-contain'
+					wrapperClassName='w-full'
+					widths={[480, 768, 1280, 1536, 1920]}
+					sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px'
 				/>
 			</div>
 		</div>

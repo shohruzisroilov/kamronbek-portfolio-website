@@ -1,5 +1,4 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
-import 'react-lazy-load-image-component/src/effects/blur.css'
+import CustomImage from '../../../components/CustomImage'
 
 const ScreenSectionTwo = () => {
 	return (
@@ -15,11 +14,14 @@ const ScreenSectionTwo = () => {
 				</p>
 			</div>
 
-			<LazyLoadImage
+			<CustomImage
 				src='https://res.cloudinary.com/dj3epjudt/image/upload/v1751026535/pnyp1h9skynkqy5ghawl.png'
-				srcSet='https://res.cloudinary.com/dj3epjudt/image/upload/v1751026535/pnyp1h9skynkqy5ghawl.png 1x, https://res.cloudinary.com/dj3epjudt/image/upload/v1751026535/emp9hgq8d4a3ys9fw3mq.png 2x'
 				alt='User flow diagram'
-				className='mt-8 w-full h-auto object-contain'
+				imageClassName='mt-8 w-full h-auto object-contain'
+				wrapperClassName='w-full'
+				widths={[480, 768, 1280, 1536, 1920]}
+				sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px'
+				effect='blur'
 			/>
 		</div>
 	)

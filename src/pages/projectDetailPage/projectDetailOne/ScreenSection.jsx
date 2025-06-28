@@ -1,5 +1,4 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
-import 'react-lazy-load-image-component/src/effects/blur.css'
+import CustomImage from '../../../components/CustomImage'
 
 const ScreenSection = () => {
 	return (
@@ -17,12 +16,17 @@ const ScreenSection = () => {
 					application.
 				</p>
 			</div>
-			<LazyLoadImage
-				src='https://res.cloudinary.com/dj3epjudt/image/upload/v1751025897/ezz3xjmhtloo8uxlvsug.png'
-				srcSet='https://res.cloudinary.com/dj3epjudt/image/upload/v1751025897/ezz3xjmhtloo8uxlvsug.png 1x, https://res.cloudinary.com/dj3epjudt/image/upload/v1751025898/qn01ggi4dnwmnbtvnky7.png 2x'
-				alt='User flow diagram'
-				className='mt-8 max-md:mt-6 w-full h-auto object-contain'
-			/>
+
+			<div className='mt-8 sm:mt-10 lg:mt-16'>
+				<CustomImage
+					src='https://res.cloudinary.com/dj3epjudt/image/upload/v1751025897/ezz3xjmhtloo8uxlvsug.png'
+					alt='User flow diagram'
+					imageClassName='mt-8 max-md:mt-6 w-full h-auto object-contain'
+					wrapperClassName='w-full'
+					widths={[480, 768, 1280, 1536, 1920]} // Rasm o'lchamlari
+					sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px' // Ekran o'lchamiga qarab
+				/>
+			</div>
 		</div>
 	)
 }

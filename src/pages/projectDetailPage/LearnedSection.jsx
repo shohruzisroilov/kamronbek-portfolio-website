@@ -1,15 +1,17 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
+import CustomImage from '../../components/CustomImage'
 
 const LearnedSection = ({ data }) => {
 	return (
 		<div className='w-full flex flex-col gap-10 mt-16'>
 			{/* Top Image */}
 			<div className='w-full'>
-				<LazyLoadImage
+				<CustomImage
 					src={data.image['1x']}
-					srcSet={`${data.image['1x']} 1x, ${data.image['2x']} 2x`}
 					alt='learning showcase image'
-					className='w-full h-auto object-contain rounded-xl'
+					imageClassName='w-full h-auto object-contain rounded-xl'
+					wrapperClassName='w-full'
+					widths={[480, 768, 1280, 1536, 1920]} // Rasmning turli o'lchamlari
+					sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px' // Ekran o'lchamiga qarab o'lcham
 				/>
 			</div>
 

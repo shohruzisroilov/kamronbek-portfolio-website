@@ -1,4 +1,4 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
+import CustomImage from '../../components/CustomImage'
 
 const WebsitePages = ({ websitePages }) => {
 	return (
@@ -32,11 +32,13 @@ const WebsitePages = ({ websitePages }) => {
 			</div>
 
 			<div className='mt-8 sm:mt-10 lg:mt-16'>
-				<LazyLoadImage
+				<CustomImage
 					src={websitePages.image['1x']}
-					srcSet={`${websitePages.image['1x']} 1x, ${websitePages.image['2x']} 2x`}
-					alt='pain image'
-					className='w-full h-auto object-contain'
+					alt='Website Page Image'
+					imageClassName='w-full h-auto object-contain'
+					wrapperClassName='w-full'
+					widths={[480, 768, 1280, 1536, 1920]} // Rasm o'lchamlari
+					sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px' // Ekran o'lchamiga qarab
 				/>
 			</div>
 		</div>

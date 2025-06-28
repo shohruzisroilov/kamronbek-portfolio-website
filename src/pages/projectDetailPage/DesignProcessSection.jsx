@@ -1,13 +1,15 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
 import LineComponent from './LineComponent'
+import CustomImage from '../../components/CustomImage'
 
 const DesignProcessSection = ({ designProcess }) => (
 	<div className='mt-12'>
-		<LazyLoadImage
+		<CustomImage
 			src={designProcess.image['1x']}
-			srcSet={`${designProcess.image['1x']} 1x, ${designProcess.image['2x']} 2x`}
 			alt='Design process diagram'
-			className='w-full h-auto object-contain'
+			imageClassName='w-full h-auto object-contain'
+			wrapperClassName='w-full'
+			widths={[480, 768, 1280, 1536, 1920]}
+			sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px'
 		/>
 		<LineComponent />
 	</div>

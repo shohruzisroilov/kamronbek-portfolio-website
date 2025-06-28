@@ -1,4 +1,4 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
+import CustomImage from '../../components/CustomImage'
 
 const PainPointsSection = ({ painPoints, projectId }) => (
 	<div className='w-full'>
@@ -31,10 +31,13 @@ const PainPointsSection = ({ painPoints, projectId }) => (
 		</div>
 
 		<div className='mt-8 sm:mt-10 lg:mt-16'>
-			<LazyLoadImage
-				src={painPoints.image}
-				alt='pain image'
-				className='w-full h-auto object-contain'
+			<CustomImage
+				src={painPoints.image} // Rasm URL
+				alt='Pain image'
+				imageClassName='w-full h-auto object-contain'
+				wrapperClassName='w-full'
+				widths={[480, 768, 1280, 1536, 1920]} // Rasm uchun turli o'lchamlar
+				sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px' // Ekran o'lchamiga qarab o'lcham
 			/>
 		</div>
 	</div>

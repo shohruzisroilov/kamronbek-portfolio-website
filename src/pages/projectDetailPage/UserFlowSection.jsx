@@ -1,4 +1,4 @@
-import { LazyLoadImage } from 'react-lazy-load-image-component'
+import CustomImage from '../../components/CustomImage'
 import LineComponent from './LineComponent'
 
 const UserFlowSection = ({ userFlow }) => (
@@ -12,12 +12,16 @@ const UserFlowSection = ({ userFlow }) => (
 			</p>
 		</div>
 
-		<LazyLoadImage
-			src={userFlow.image['1x']}
-			srcSet={`${userFlow.image['1x']} 1x, ${userFlow.image['2x']} 2x`}
-			alt='User flow'
-			className='mt-6 w-full h-auto object-contain'
-		/>
+		<div className='mt-6'>
+			<CustomImage
+				src={userFlow.image['1x']}
+				alt='User flow'
+				imageClassName='w-full h-auto object-contain'
+				wrapperClassName='w-full'
+				widths={[480, 768, 1280, 1536, 1920]} // Rasm o'lchamlari
+				sizes='(max-width: 768px) 100vw, (max-width: 1280px) 80vw, 1440px' // Ekran o'lchamiga qarab
+			/>
+		</div>
 
 		<LineComponent />
 	</div>
