@@ -1,15 +1,8 @@
 import { FaArrowRightLong } from 'react-icons/fa6'
-import { useNavigate } from 'react-router-dom'
 import { projects } from '../../utils/portfolioProjectsData'
 import CustomImage from '../../components/CustomImage'
 
 const Projects = () => {
-	const navigate = useNavigate()
-
-	const handleNavigate = id => {
-		navigate(`/projects/${id}`)
-	}
-
 	return (
 		<div className='w-full px-4 sm:px-8 lg:px-16'>
 			{/* First Large Project */}
@@ -21,15 +14,12 @@ const Projects = () => {
 							<CustomImage
 								src={project.img}
 								alt={project.title}
-								imageClassName='w-full h-auto object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
+								imageClassName='w-full h-auto max-md:min-h-[265px] object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
 								wrapperClassName='w-full'
 							/>
 
 							{/* Navigate Button */}
-							<div
-								className='w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-4 left-4 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'
-								onClick={() => handleNavigate(project.id)}
-							>
+							<div className='w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-4 left-4 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
 								<FaArrowRightLong className='text-white text-xl sm:text-2xl' />
 							</div>
 
@@ -62,15 +52,12 @@ const Projects = () => {
 								<CustomImage
 									src={project.img}
 									alt={project.title}
-									imageClassName='w-full h-auto object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
+									imageClassName='w-full h-auto max-md:h-[265px] object-cover rounded-2xl transition-transform duration-500 ease-in-out group-hover:scale-105'
 									wrapperClassName='w-full'
 								/>
 
 								{/* Navigate Button */}
-								<div
-									className='w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-4 left-4 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'
-									onClick={() => handleNavigate(project.id)}
-								>
+								<div className='w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full bg-[#4A9CF3] flex items-center justify-center absolute bottom-4 left-4 cursor-pointer transition-transform duration-300 hover:scale-110 hover:bg-[#3a8de0] shadow-lg'>
 									<FaArrowRightLong className='text-white text-xl sm:text-2xl' />
 								</div>
 

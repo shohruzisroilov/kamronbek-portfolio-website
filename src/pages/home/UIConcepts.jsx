@@ -32,7 +32,7 @@ const UIConcepts = () => {
 						key={img.id}
 						src={img.img}
 						alt={`UI Concept ${index + 1}`}
-						imageClassName='w-full h-auto object-contain rounded-xl transition-transform duration-300 hover:scale-[1.02]'
+						imageClassName='w-full h-auto max-md:h-[265px] object-top object-cover rounded-xl transition-transform duration-300 hover:scale-[1.02]'
 						wrapperClassName='w-full'
 					/>
 				))}

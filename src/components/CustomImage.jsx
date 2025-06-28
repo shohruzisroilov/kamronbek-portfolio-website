@@ -24,6 +24,7 @@ const CustomImage = ({
 			effect={effect}
 			className={imageClassName}
 			wrapperClassName={wrapperClassName}
+			loading='eager'
 		/>
 	)
 }
