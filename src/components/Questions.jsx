@@ -14,9 +14,14 @@ const Questions = () => {
 			</div>
 
 			{/* Button */}
-			<button className='bg-white w-full sm:w-64 md:w-72 lg:w-80 h-14 sm:h-[3.5rem] md:h-[4rem] lg:h-[4.25rem] rounded-full px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-center gap-2 sm:gap-3 text-[#4A9CF3] font-medium text-base sm:text-lg md:text-xl lg:text-2xl leading-tight hover:scale-105 hover:shadow-lg transition-all duration-300'>
+			<a
+				href='https://www.linkedin.com/in/kamronbek-saparbaev-08ba26237/'
+				target='_blank'
+				rel='noopener noreferrer'
+				className='bg-white w-full sm:w-64 md:w-72 lg:w-80 h-14 sm:h-[3.5rem] md:h-[4rem] lg:h-[4.25rem] rounded-full px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-center gap-2 sm:gap-3 text-[#4A9CF3] font-medium text-base sm:text-lg md:text-xl lg:text-2xl leading-tight hover:scale-105 hover:shadow-lg transition-all duration-300'
+			>
 				Let’s talk <FaArrowRightLong className='ml-1 sm:ml-2' />
-			</button>
+			</a>
 		</div>
 	)
 }
