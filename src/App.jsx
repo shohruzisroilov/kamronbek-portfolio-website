@@ -3,10 +3,12 @@ import Layout from './layout/Layout'
 import { About, HomePage, ProjectDetail } from './pages'
 import { ScrollToTop } from './components'
 import Portfolio from './pages/portfolio/Portfolio'
+import Analytics from './Analytics'
 
 const App = () => {
 	return (
 		<>
+			<Analytics />
 			<ScrollToTop />
 			<Routes>
 				<Route path='/' element={<Layout />}>
