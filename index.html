@@ -47,10 +47,9 @@
 		<!-- Robots -->
 		<meta name="robots" content="index, follow" />
 
-		<!-- Google Analytics GA4 -->
 		<script
 			async
-			src="https://www.googletagmanager.com/gtag/js?id=G-5LDJL2N9V7"
+			src="https://www.googletagmanager.com/gtag/js?id=G-KRG5947VX4"
 		></script>
 		<script>
 			window.dataLayer = window.dataLayer || []
@@ -58,8 +57,9 @@
 				dataLayer.push(arguments)
 			}
 			gtag('js', new Date())
-
-			gtag('config', 'G-5LDJL2N9V7')
+			gtag('config', 'G-KRG5947VX4', {
+				page_path: window.location.pathname,
+			})
 		</script>
 	</head>
 
