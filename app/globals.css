@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+/* Make dark: variant respond to .dark class (next-themes) instead of media query */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Base — always fixed */
+  --white: #ffffff;
+  --black: #000000;
+  --black-10: #242424;
+  --black-20: #f3f4f6;
+
+  /* Accent — always fixed */
+  --danger: #ef4444;
+
+  /* Light theme (default) */
+  --bg: #ffffff;
+  --bg-soft: #f8f8f8;
+  --bg-card: #f0f0f0;
+
+  --surface: #e5e7eb;
+  --subtle: #d1d5db;
+  --off-white: #f9fafb;
+
+  --text-primary: #0a0a0a;
+  --text-secondary: #555555;
+  --text-muted: #6b6b6b;
+  --text-faint: #999999;
+}
+
+.dark {
+  /* Dark theme */
+  --bg: #0a0a0a;
+  --bg-soft: #1a1a1a;
+  --bg-card: #1e1e1e;
+  --black-20: #0e0e0e;
+
+  --surface: #f3f4f6;
+  --subtle: #e5e5e5;
+  --off-white: #f5f5f5;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1a1;
+  --text-muted: #b5b5b5;
+  --text-faint: #666666;
+}
+
+@theme inline {
+  --color-white: var(--white);
+  --color-black: var(--black);
+  --color-border: var(--bg-card);
+  --color-bg: var(--bg);
+  --color-bg-soft: var(--bg-soft);
+  --color-bg-card: var(--bg-card);
+  --color-surface: var(--surface);
+  --color-black-20: var(--black-20);
+  --color-subtle: var(--subtle);
+  --color-off-white: var(--off-white);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-text-faint: var(--text-faint);
+  --color-danger: var(--danger);
+  --font-sans: var(--font-bricolage-grotesque);
+
+  --animate-fade-up: fade-up 1.5s ease-out both;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-bricolage-grotesque);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  body {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  body {
+    padding-inline: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    padding-inline: 4rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  body {
+    padding-inline: 0;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scrollbar - WebKit (Chrome, Safari) */
+/* ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a9cf3;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5383b5;
+} */
