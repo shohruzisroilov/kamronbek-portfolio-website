@@ -10,14 +10,22 @@ export type Experience = {
 export const EXPERIENCES: Experience[] = [
   {
     id: 1,
-    company: "Bolder Apps",
+    company: "SQB Bank",
     role: "UX/UI Designer",
-    description: "Leading design for 10+ mobile apps with 500K+ combined users",
-    period: "July 2025 - Now",
+    description: "Designing digital banking products, web and mobile applications",
+    period: "April 2026 - Now",
     current: true,
   },
   {
     id: 2,
+    company: "Bolder Apps",
+    role: "UX/UI Designer",
+    description: "Leading design for 10+ mobile apps with 500K+ combined users",
+    period: "July 2025 - April 2026",
+    current: false,
+  },
+  {
+    id: 3,
     company: "Tourism Committee of Uzbekistan",
     role: "Product Designer - Head of IT department",
     description:
@@ -26,7 +34,7 @@ export const EXPERIENCES: Experience[] = [
     current: false,
   },
   {
-    id: 3,
+    id: 4,
     company: "Udevs IT company",
     role: "UX/UI Designer",
     description:
@@ -35,7 +43,7 @@ export const EXPERIENCES: Experience[] = [
     current: false,
   },
   {
-    id: 4,
+    id: 5,
     company: "OKS Technologies",
     role: "UX/UI Designer",
     description:
@@ -44,7 +52,7 @@ export const EXPERIENCES: Experience[] = [
     current: false,
   },
   {
-    id: 5,
+    id: 6,
     company: "Freelance Designer",
     role: "UX/UI Designer & Graphic Designer",
     description: "45+ happy clients, specializing in SaaS and startup products",
